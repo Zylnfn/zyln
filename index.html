@@ -187,7 +187,7 @@ footer a{color:var(--mute)}
       <h1>Ton PC de jeu réglé au plus juste, sans rien casser.</h1>
       <p class="lead">Zyln Optimiseur lit ton vrai matériel, applique seulement les réglages qui lui conviennent, vérifie chaque changement et peut tout remettre comme avant en un clic.</p>
       <div class="cta">
-        <a class="btn main dl-link" href="https://github.com/Zylnfn/zyln/releases/latest">
+        <a class="btn main dl-link" href="https://github.com/Zylnfn/zyln/releases/latest/download/ZylnOptimiseur-Setup-0.9.4.exe">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
           Télécharger pour Windows
         </a>
@@ -321,7 +321,7 @@ footer a{color:var(--mute)}
     <h2>Télécharger Zyln Optimiseur</h2>
     <p class="lead">Version <span class="ver">0.9.4</span>. L'installateur contient le guide de démarrage, le contrat de licence et un désinstalleur qui remet tout comme avant.</p>
     <div class="cta">
-      <a class="btn main dl-link" href="https://github.com/Zylnfn/zyln/releases/latest">
+      <a class="btn main dl-link" href="https://github.com/Zylnfn/zyln/releases/latest/download/ZylnOptimiseur-Setup-0.9.4.exe">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
         Télécharger l'installateur
       </a>
@@ -348,7 +348,7 @@ footer a{color:var(--mute)}
   // Liens d'achat (boutique Gumroad, Lemon Squeezy, Discord…) et contact.
   const CONFIG = {
     version: "0.9.4",
-    installateur: "https://github.com/Zylnfn/zyln/releases/latest",
+    installateur: "https://github.com/Zylnfn/zyln/releases/latest/download/ZylnOptimiseur-Setup-0.9.4.exe",
     prix: { licence: "" },        // ex. "19,99 €"
     achat: { licence: "" },       // lien de ta boutique
     discord: "",
@@ -420,6 +420,18 @@ footer a{color:var(--mute)}
   if (CONFIG.email) bits.push(`<a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>`);
   $("#contactText").innerHTML = bits.length ? bits.join(" ou ") : "les liens arrivent bientôt.";
   $("#year").textContent = new Date().getFullYear();
+
+  // Trouve tout seul la dernière version publiée sur GitHub (lien direct vers le .exe)
+  fetch("https://api.github.com/repos/Zylnfn/zyln/releases/latest")
+    .then(r => r.ok ? r.json() : null)
+    .then(rel => {
+      const exe = rel && (rel.assets || []).find(a => /\.exe$/i.test(a.name));
+      if (!exe) return;
+      document.querySelectorAll(".dl-link").forEach(a => a.href = exe.browser_download_url);
+      const v = String(rel.tag_name || "").replace(/^v/, "");
+      if (v) document.querySelectorAll(".ver").forEach(e => e.textContent = v);
+    })
+    .catch(() => {});
 }
 </script>
 </body>
