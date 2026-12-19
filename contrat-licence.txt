@@ -1,0 +1,23 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL - ZYLN OPTIMISEUR
+(Modèle à faire relire par un professionnel du droit avant la mise en vente.)
+
+1. OBJET
+Le présent contrat définit les conditions dans lesquelles l'éditeur de Zyln Optimiseur (ci-après « l'Éditeur ») concède à l'utilisateur (ci-après « l'Utilisateur ») un droit d'utilisation du logiciel Zyln Optimiseur (ci-après « le Logiciel »). En installant ou en utilisant le Logiciel, l'Utilisateur accepte ce contrat sans réserve.
+
+2. LICENCE
+L'Éditeur concède à l'Utilisateur une licence personnelle, non exclusive et non transférable d'utilisation du Logiciel, sur le nombre d'ordinateurs prévu par la licence achetée. Toute copie, revente, location, décompilation ou modification du Logiciel, ainsi que tout contournement du système d'activation, est interdit, sauf dans les cas autorisés par la loi.
+
+3. FONCTIONNEMENT DU LOGICIEL
+Le Logiciel modifie des réglages du système d'exploitation Windows (registre, services, tâches planifiées, plan d'alimentation, paramètres réseau et graphiques). Avant toute modification, le Logiciel propose la création d'un point de restauration Windows et enregistre l'état d'origine des réglages afin de permettre leur restauration. Les résultats (performances, images par seconde, latence) dépendent du matériel, des pilotes, des logiciels installés et de l'usage. Aucun gain de performance n'est garanti. Les mesures affichées par le Logiciel sont réalisées sur l'ordinateur de l'Utilisateur et sont fournies à titre indicatif.
+
+4. PRÉCAUTIONS
+L'Utilisateur est invité à sauvegarder ses données importantes avant toute optimisation et à accepter la création du point de restauration proposée par le Logiciel. Certaines optimisations peuvent désactiver des fonctions de Windows (par exemple l'impression, des services Xbox, des notifications) ; elles sont signalées dans le Logiciel et peuvent être restaurées.
+
+5. RESPONSABILITÉ
+Le Logiciel est fourni « en l'état ». Dans les limites autorisées par la loi, l'Éditeur ne saurait être tenu responsable des dommages indirects (perte de données, perte d'exploitation, incompatibilité avec un logiciel tiers ou un anti-triche, etc.) résultant de l'utilisation du Logiciel. La responsabilité de l'Éditeur est limitée au montant payé par l'Utilisateur pour la licence. Rien dans ce contrat ne limite les droits dont l'Utilisateur bénéficie en tant que consommateur au titre de la loi applicable (notamment la garantie légale de conformité).
+
+6. DONNÉES PERSONNELLES
+Le Logiciel fonctionne sans compte et n'envoie aucune information sur l'ordinateur de l'Utilisateur à l'Éditeur. Le code de PC affiché lors de l'activation est une empreinte anonyme qui ne sert qu'à lier la licence à l'ordinateur. Le test de débit réseau contacte un serveur de test public uniquement à la demande de l'Utilisateur.
+
+7. DROIT APPLICABLE
+Le présent contrat est soumis au droit français. Tout litige relève des juridictions compétentes conformément aux règles applicables aux consommateurs.
