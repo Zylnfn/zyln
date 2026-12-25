@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZYLN by ZYLO</title>
-<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 10 et 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, une vidéo verticale, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
+<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 10 et 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, une vidéo verticale, le guide d'installation, la réinitialisation facultative, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
 <meta name="description" content="ZYLN analyse ton PC Windows 10 ou 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. Gratuit.">
 <meta property="og:title" content="ZYLN by ZYLO">
 <meta property="og:description" content="Ton PC réglé pour le jeu et le live. Gratuit, pour Windows 10 et 11.">
@@ -112,7 +112,7 @@ figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 .save{background:var(--violet);color:#fff}
 .save .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px);align-items:center}
 .save p{font-size:19px;color:#f3eaff}
-.save ul{margin:0;padding:24px 24px 24px 44px;background:#07030f;border-radius:16px;display:grid;gap:8px}
+.save ul{margin:14px 0 0;padding:24px 24px 24px 44px;background:#07030f;border-radius:16px;display:grid;gap:8px}
 .save li::marker{color:var(--pink)}
 @media(max-width:860px){.save .wrap{grid-template-columns:minmax(0,1fr)}}
 
@@ -213,7 +213,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   <div><h2>L'opti ZYLN de A à Z, en vidéo</h2>
   <p class="lead">En une minute et demie : ta clé, l'analyse, l'optimisation, puis chaque nouveauté page par page.</p>
   <p>La vidéo a été faite avec la version 0.8.0 et ne cite que Windows 11. Depuis la 0.8.1, ZYLN s'installe aussi sur Windows 10.</p>
-  <p><b>Avant de te lancer, suis <a href="#sauvegarde">la sauvegarde et l'installation</a> expliquées plus bas.</b></p>
+  <p><b>Prêt à te lancer ? Suis <a href="#guide">l'installation étape par étape</a>.</b></p>
   <details class="texte"><summary>Lire le texte de la vidéo</summary><p>Ton PC a des chutes de FPS ? Je te montre l'opti ZYLN de A à Z.</p><p>Étape 1 : installe ZYLN sur ton Windows 11, sans rien réinstaller. Envoie ton code PC sur Discord, et colle la clé que tu reçois.</p><p>Étape 2 : ouvre la page Optimisation. ZYLN lit chaque réglage. Ce qui est déjà bon, il n'y touche pas.</p><p>Étape 3 : ferme Fortnite et clique sur Optimiser ce PC. Un point de restauration est demandé avant de commencer, et chaque réglage s'annule quand tu veux.</p><p>Moins de processus : les services Windows sont regroupés, et l'arrière-plan est allégé pendant ton jeu.</p><p>Carte NVIDIA : puissance maximale en jeu, et une seule image d'avance, pour moins de délai. Sur AMD, ZYLN te dit quoi régler.</p><p>Processeur : Fortnite passe en priorité haute, et Defender ne relit plus les fichiers ouverts par ton jeu. Ton antivirus reste actif.</p><p>Fortnite et Retrac : ombres et effets au plus bas, et couleurs compétition à 75 % sur NVIDIA.</p><p>Mémoire : dès 50 % de RAM occupée, ZYLN libère celle des logiciels en arrière-plan.</p><p>Manette : ZYLN mesure son rythme d'envoi, et garde tes ports USB éveillés.</p><p>Côté chauffe : tes températures en direct, et les ventilateurs de ta carte NVIDIA à 65 % minimum.</p><p>Tu streames ? Active le mode Live : ton jeu passe en premier, et les notifications sont coupées.</p><p>Dernière étape : redémarre ton PC et lance ta partie.</p><p>Pour avoir ta clé, rejoins le Discord ZYLN !</p></details>
   <p class="credit">Voix : SIWIS, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
   <div class="screen" id="screen"><img src="video/zyln-de-a-a-z.jpg" width="720" height="1280" alt=""><p>La vidéo arrive bientôt.</p></div>
@@ -350,18 +350,10 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   </div>
 </div></section>
 
-<section class="band save" id="sauvegarde"><div class="wrap">
-  <div><h2>Avant d'installer, sauvegarde tes fichiers</h2>
-    <p>ZYLN se pose sur un Windows propre : on te demande de réinitialiser ton PC avant l'installation. <b>Cette réinitialisation peut effacer tout ce qu'il contient.</b></p>
-    <p>Copie ce que tu veux garder sur une clé USB, un disque externe ou un cloud, puis ouvre une ou deux copies pour vérifier. Windows propose aussi « Conserver mes fichiers », mais tes logiciels seront supprimés, et une copie ailleurs reste plus sûre.</p></div>
-  <ul><li>Photos, vidéos et clips</li><li>Documents et téléchargements</li><li>Mots de passe et favoris du navigateur</li><li>Réglages de jeux et de périphériques</li><li>Clé de récupération BitLocker, si ton disque est chiffré</li><li>Identifiants de tes comptes Epic, Steam, Riot et Microsoft</li></ul>
-</div></section>
-
 <section class="band" id="guide"><div class="wrap">
   <h2>L'installation, étape par étape</h2>
+  <p class="lead">ZYLN s'installe sur ton Windows actuel, sans rien réinstaller. Tes fichiers et tes jeux restent en place.</p>
   <ol class="guide">
-    <li><b>Sauvegarde tes fichiers</b><span>Sur un support débranché du PC pendant la suite.</span></li>
-    <li><b>Réinitialise Windows</b><span>Windows 11 : Paramètres, Système, Récupération. Windows 10 : Paramètres, Mise à jour et sécurité, Récupération. Puis « Réinitialiser ce PC ». Garde un portable branché au secteur.</span></li>
     <li><b>Récupère ZYLN</b><span>Rejoins le Discord pour avoir l'installateur.</span></li>
     <li><b>Lance l'installateur</b><span>Windows peut afficher un avertissement, car le logiciel n'est pas signé. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</span></li>
     <li><b>Envoie ton code PC</b><span>Au premier lancement, clique sur « Copier » à côté du code. Envoie-le à ZYLO ou à ZYLN sur Discord, ou crée un ticket dans le salon #🎫・ᴛɪᴄᴋᴇᴛ.</span></li>
@@ -375,6 +367,14 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
     <div><b><svg aria-hidden="true"><use href="#discord"/></svg>Un message ou un ticket</b><p>Envoie ce code à ZYLO ou à ZYLN sur Discord, ou crée un ticket dans le salon <strong>#🎫・ᴛɪᴄᴋᴇᴛ</strong>. Tu reçois ta clé en retour.</p></div>
     <div><b>Ta clé personnelle</b><p>Elle ouvre ZYLN sur ce PC seulement, même sans Internet. Garde-la.</p></div>
   </div></div>
+</div></section>
+
+<section class="band save" id="sauvegarde"><div class="wrap">
+  <div><h2>Repartir d'un Windows propre, si tu veux</h2>
+    <p>ZYLN n'en a pas besoin : il s'installe sur ton Windows actuel. Une réinitialisation peut aider si ton PC est encombré ou s'il a déjà reçu d'autres optimiseurs.</p>
+    <p><b>Attention, elle retire tes logiciels et tes jeux, et peut effacer tous tes fichiers.</b> Copie d'abord ce que tu veux garder sur une clé USB, un disque externe ou un cloud, puis ouvre une ou deux copies pour vérifier.</p>
+    <p>Windows 11 : Paramètres, Système, Récupération. Windows 10 : Paramètres, Mise à jour et sécurité, Récupération. Puis « Réinitialiser ce PC ». Garde un portable branché au secteur.</p></div>
+  <div><h3>À sauvegarder avant</h3><ul><li>Photos, vidéos et clips</li><li>Documents et téléchargements</li><li>Mots de passe et favoris du navigateur</li><li>Réglages de jeux et de périphériques</li><li>Clé de récupération BitLocker, si ton disque est chiffré</li><li>Identifiants de tes comptes Epic, Steam, Riot et Microsoft</li></ul></div>
 </div></section>
 
 <section class="band deep" id="prix"><div class="wrap free">
@@ -406,7 +406,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   <div><h2>Obtenir ZYLN</h2>
     <p class="lead">Version <span id="version"></span>, environ 160 Mo, en 64 bits, pour Windows 10 (version 2004 ou plus récente) et Windows 11. Un seul fichier, rien d'autre à installer.</p>
     <p class="note" id="jeune">ZYLN est tout jeune. La compatibilité Windows 10 a été vérifiée sur un Windows simulé, pas encore sur un vrai PC, et aucun gain de FPS n'a été mesuré. Commence par le mode simulation et raconte-nous sur Discord.</p>
-    <div class="cta"><a class="btn dis" id="dl" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Demander l'installateur</a><a class="btn line" href="#sauvegarde">Relire la partie sauvegarde</a></div></div>
+    <div class="cta"><a class="btn dis" id="dl" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Demander l'installateur</a><a class="btn line" href="#guide">Voir l'installation</a></div></div>
 </div></section>
 </main>
 
@@ -434,8 +434,8 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 
   const faq = [
     ["Combien de FPS je vais gagner ?", "Personne ne peut te le dire d'avance. Un PC mal réglé peut y gagner, un PC déjà bien réglé bougera peu ou pas du tout. ZYLN ne promet aucun chiffre : il mesure chez toi, avant et après."],
-    ["Pourquoi réinitialiser mon PC avant ?", "Pour partir d'un Windows propre, sans restes d'anciens optimiseurs ni logiciels oubliés. C'est l'étape qui peut effacer tes fichiers, alors fais ta sauvegarde d'abord."],
-    ["Mes jeux seront-ils supprimés ?", "Oui, la réinitialisation retire les logiciels et les jeux. Tu les retélécharges ensuite avec tes comptes, et la page Applications de ZYLN réinstalle les lanceurs en un clic."],
+    ["Dois-je réinitialiser mon PC avant ?", "Non, c'est facultatif. Cela peut aider si ton PC est encombré ou s'il a déjà reçu d'autres optimiseurs. Une réinitialisation peut effacer tes fichiers : fais une sauvegarde avant."],
+    ["ZYLN supprime-t-il mes jeux ?", "Non. Seule une réinitialisation de Windows, si tu la choisis, retire les logiciels et les jeux. Tu les retélécharges ensuite avec tes comptes, et la page Applications de ZYLN réinstalle les lanceurs en un clic."],
     ["C'est quoi le code PC ?", "Un code propre à ton ordinateur, affiché au premier lancement. Tu l'envoies à ZYLO ou à ZYLN sur Discord, ou dans un ticket du salon #🎫・ᴛɪᴄᴋᴇᴛ, et tu reçois une clé qui marche sur ce PC."],
     ["Je dois redemander une clé après une réinitialisation ?", "Normalement non : le code est lié à ta carte mère, donc ta clé doit rester valable. Si tu changes de carte mère ou de PC, il t'en faudra une nouvelle."],
     ["Pourquoi Windows affiche un avertissement ?", "Parce que ZYLN n'est pas signé avec un certificat payant. Windows prévient pour tout logiciel qu'il ne connaît pas. Prends l'installateur uniquement sur notre Discord."],
