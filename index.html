@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZYLN by ZYLO</title>
-<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, un guide vidéo, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
-<meta name="description" content="ZYLN analyse ton PC Windows 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. Gratuit.">
+<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 10 et 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, un guide vidéo, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
+<meta name="description" content="ZYLN analyse ton PC Windows 10 ou 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. Gratuit.">
 <meta property="og:title" content="ZYLN by ZYLO">
-<meta property="og:description" content="Ton PC réglé pour le jeu et le live. Gratuit, pour Windows 11.">
+<meta property="og:description" content="Ton PC réglé pour le jeu et le live. Gratuit, pour Windows 10 et 11.">
 <meta property="og:image" content="https://zylnfn.github.io/zyln/img/partage.jpg">
 <link rel="icon" href="img/icone.png" type="image/png">
 <style>
@@ -188,7 +188,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
       <a class="btn dis" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Rejoindre le Discord</a>
       <a class="btn line" href="#guide">Voir comment l'installer</a>
     </div>
-    <ul><li>Gratuit</li><li>Windows 11, 64 bits</li><li>Réglages réversibles</li></ul>
+    <ul><li>Gratuit</li><li>Windows 10 et 11</li><li>Réglages réversibles</li></ul>
   </div>
 </section>
 
@@ -209,6 +209,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   <h2>Installe ZYLN avec la vidéo</h2>
   <p class="lead">En moins de deux minutes, une voix te guide de la sauvegarde de tes fichiers jusqu'à ta première analyse.</p>
   <div class="screen" id="screen"><img src="img/partage.jpg" width="1280" height="720" alt=""><p>La vidéo arrive bientôt.</p></div>
+  <p style="margin:14px 0 0">Depuis cette vidéo, ZYLN fonctionne aussi sur Windows 10, à partir de la version 2004.</p>
   <details class="texte"><summary>Lire le texte de la vidéo</summary><p>Salut ! Aujourd'hui, je te montre comment installer ZYLN, étape par étape. C'est gratuit, et tu vas voir, c'est vraiment simple.</p><p>Première étape : tu sauvegardes tes fichiers. Tes photos, tes clips, tes documents : tout ce que tu veux garder, tu le copies sur une clé USB.</p><p>Ensuite, tu réinitialises ton PC. Dans les Paramètres, tu vas dans Système, puis Récupération, et tu cliques sur Réinitialiser le PC. Attention, ça peut tout effacer, donc jamais sans ta sauvegarde !</p><p>Une fois Windows tout propre, tu lances l'installateur de ZYLN. Windows va peut-être t'avertir, parce que le logiciel n'est pas signé. Si ton fichier vient bien de notre site ou de notre Discord, clique sur Informations complémentaires, puis sur Exécuter quand même.</p><p>ZYLN s'ouvre, et il t'affiche le code de ton PC. Tu le copies, et tu l'envoies sur Discord : en message à ZYLO ou à ZYLN, ou en créant un ticket dans le salon ticket.</p><p>Dès que tu reçois ta clé, tu mets ton pseudo, tu colles la clé, et tu te connectes. Et garde-la bien : elle marche seulement sur ton PC.</p><p>Dernière étape, la meilleure : tu cliques sur Analyser et optimiser. ZYLN regarde ton PC, et te propose des réglages. Tu choisis, tu appliques, et si ça ne te plaît pas, tu reviens en arrière.</p><p>Et voilà, ZYLN est prêt ! Tu as tes jeux, le mode Live pour TikTok, tes clips avec le montage, tes périphériques, tes applications, et les températures de ton PC.</p><p>Par contre, on est honnêtes avec toi : c'est une toute première version, pas encore testée sur un vrai Windows 11, et on ne promet pas de FPS magiques. Donc, dis-nous ce que tu en penses ! Rejoins-nous sur Discord, et bon jeu !</p></details>
 </div></section>
 
@@ -217,15 +218,16 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   <p class="lead">Chaque partie a sa page dans le logiciel. Touche une image pour l'agrandir.</p>
 
   <article class="feat">
-    <div><h3>L'analyse et le plan de réglages</h3>
-      <p>Un bouton, et ZYLN passe en revue ton matériel et Windows. Tu reçois une liste triée : recommandé, facultatif, et à faire toi-même.</p>
+    <div><h3>L'optimisation complète</h3>
+      <p>ZYLN lit chaque réglage de ton PC, te montre ce qui est à corriger et laisse tranquille ce qui est déjà bon.</p>
       <ul class="tick">
-        <li><div><b>Écran à sa vraie fréquence.</b> <span>Un écran 165 Hz resté à 60 Hz est repéré et corrigé.</span></div></li>
-        <li><div><b>Alimentation et mode Jeu.</b> <span>Remis dans le bon sens s'ils brident ton PC.</span></div></li>
-        <li><div><b>Démarrage plus léger.</b> <span>Tu vois ce qui se lance avec Windows et tu décides.</span></div></li>
+        <li><div><b>Tout est trié.</b> <span>Processus, processeur, carte graphique, latence, réseau, alimentation, services et nettoyage.</span></div></li>
+        <li><div><b>Profil NVIDIA.</b> <span>Réglé pour ton jeu dans le pilote. Sur AMD, ZYLN te dit quoi changer toi-même.</span></div></li>
+        <li><div><b>Moins de processus.</b> <span>Les services de Windows sont regroupés et l'arrière-plan passe après ton jeu.</span></div></li>
         <li><div><b>Mode simulation.</b> <span>Tout se déroule sans rien modifier, pour voir avant.</span></div></li>
-      </ul></div>
-    <figure class="shot"><img src="img/analyse.webp" width="1008" height="750" loading="lazy" alt="Plan de réglages : passer l'écran à 165 Hz et arrêter l'enregistrement permanent de Windows, avec la raison de chacun"></figure>
+      </ul>
+      <p class="note">Un point de restauration Windows est demandé avant la première optimisation, et chaque réglage s'annule seul.</p></div>
+    <figure class="shot"><img src="img/optimisation.webp" width="1040" height="775" loading="lazy" alt="Page Optimisation de ZYLN : réglages à appliquer, réglages déjà bons et rubriques"></figure>
   </article>
 
   <article class="feat">
@@ -291,7 +293,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
       <p>ZYLN compare la chaleur de tes composants à la limite donnée par leur constructeur, et te prévient quand tu t'en approches.</p>
       <ul class="tick">
         <li><div><b>Carte graphique.</b> <span>Lue directement dans son pilote.</span></div></li>
-        <li><div><b>Processeur.</b> <span>Affiché si HWiNFO, MSI Afterburner ou Core Temp est ouvert, ou avec certaines cartes mères ASUS.</span></div></li>
+        <li><div><b>Processeur.</b> <span>ZYLN peut installer MSI Afterburner pour la lire, si tu acceptes. Il ajoute son propre pilote, qu'un anti-triche peut refuser.</span></div></li>
         <li><div><b>Jamais d'invention.</b> <span>Sans capteur lisible, tu lis « Non disponible ».</span></div></li>
       </ul></div>
     <figure class="shot"><img src="img/temperatures.webp" width="1040" height="775" loading="lazy" alt="Page Protection thermique avec les températures du processeur et de la carte graphique"></figure>
@@ -331,10 +333,11 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   </ol>
   <div class="two">
     <div><h3>Ce que ZYLN ne touche pas</h3>
-      <ul class="never"><li>Defender, le pare-feu et Windows Update.</li><li>Les anti-triches et la mémoire des jeux.</li><li>Les fichiers des jeux, sauf le fichier d'options vidéo de Fortnite, sauvegardé avant.</li><li>Tes pilotes : ZYLN n'en installe aucun.</li><li>TikTok LIVE Studio et Spotify, jamais fermés à ta place. Discord, seulement si tu acceptes.</li></ul></div>
+      <ul class="never"><li>La protection en temps réel de Defender, le pare-feu et Windows Update.</li><li>Les anti-triches et la mémoire des jeux.</li><li>Les fichiers des jeux, sauf le fichier d'options de Fortnite, sauvegardé avant.</li><li>Les pilotes déjà installés : ZYLN n'en remplace aucun.</li><li>TikTok LIVE Studio et Spotify, jamais fermés à ta place. Discord, seulement si tu acceptes.</li></ul></div>
     <div><h3>Ce qu'il faut savoir</h3>
       <ul class="tick">
         <li><div><b>Deux exceptions.</b> <span>Le nettoyage des fichiers temporaires et celui du cache de Discord ne s'annulent pas. ZYLN te demande une confirmation à part.</span></div></li>
+        <li><div><b>Defender reste actif.</b> <span>ZYLN décale ses analyses planifiées et lui demande de ne pas relire les fichiers ouverts par le jeu. Cette exception s'annule aussi.</span></div></li>
         <li><div><b>Tes données restent chez toi.</b> <span>ZYLN n'envoie rien de lui-même. Tes clips vont dans ton dossier Vidéos.</span></div></li>
         <li><div><b>Internet sert à trois choses.</b> <span>L'image de tes jeux Epic, les applis que tu installes et les pages de fabricants que tu ouvres.</span></div></li>
       </ul></div>
@@ -352,7 +355,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   <h2>L'installation, étape par étape</h2>
   <ol class="guide">
     <li><b>Sauvegarde tes fichiers</b><span>Sur un support débranché du PC pendant la suite.</span></li>
-    <li><b>Réinitialise Windows</b><span>Paramètres, Système, Récupération, puis « Réinitialiser ce PC ». Garde un portable branché au secteur.</span></li>
+    <li><b>Réinitialise Windows</b><span>Windows 11 : Paramètres, Système, Récupération. Windows 10 : Paramètres, Mise à jour et sécurité, Récupération. Puis « Réinitialiser ce PC ». Garde un portable branché au secteur.</span></li>
     <li><b>Récupère ZYLN</b><span>Rejoins le Discord pour avoir l'installateur.</span></li>
     <li><b>Lance l'installateur</b><span>Windows peut afficher un avertissement, car le logiciel n'est pas signé. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</span></li>
     <li><b>Envoie ton code PC</b><span>Au premier lancement, clique sur « Copier » à côté du code. Envoie-le à ZYLO ou à ZYLN sur Discord, ou crée un ticket dans le salon #🎫・ᴛɪᴄᴋᴇᴛ.</span></li>
@@ -374,7 +377,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
     <b>Avec un tuto au hasard</b><b>Avec ZYLN</b>
     <span>Les mêmes réglages pour tout le monde</span><span>Une analyse de ton PC d'abord</span>
     <span>« +200 FPS » dans le titre</span><span>Tes FPS mesurés, avant et après</span>
-    <span>Des protections de Windows coupées</span><span>Defender et pare-feu intacts</span>
+    <span>Des protections de Windows coupées</span><span>Defender et pare-feu actifs</span>
     <span>Difficile de revenir en arrière</span><span>Chaque réglage gardé et réversible</span>
   </div>
 </div></section>
@@ -395,8 +398,8 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 <section class="band dl" id="telecharger"><div class="wrap">
   <img src="img/logo.webp" width="760" height="706" loading="lazy" alt="Logo ZYLN by ZYLO Optimisation">
   <div><h2>Obtenir ZYLN</h2>
-    <p class="lead">Version <span id="version"></span>, environ 160 Mo, pour Windows 11 en 64 bits. Rien d'autre à installer.</p>
-    <p class="note" id="jeune">ZYLN est tout jeune : il a passé ses tests automatiques, mais n'a pas encore été essayé sur un vrai PC Windows 11. Commence par le mode simulation et raconte-nous sur Discord.</p>
+    <p class="lead">Version <span id="version"></span>, environ 160 Mo, en 64 bits, pour Windows 10 (version 2004 ou plus récente) et Windows 11. Un seul fichier, rien d'autre à installer.</p>
+    <p class="note" id="jeune">ZYLN est tout jeune. La compatibilité Windows 10 a été vérifiée sur un Windows simulé, pas encore sur un vrai PC, et aucun gain de FPS n'a été mesuré. Commence par le mode simulation et raconte-nous sur Discord.</p>
     <div class="cta"><a class="btn dis" id="dl" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Demander l'installateur</a><a class="btn line" href="#sauvegarde">Relire la partie sauvegarde</a></div></div>
 </div></section>
 </main>
@@ -413,12 +416,12 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   // ====== À MODIFIER ======
   const CONFIG = {
     discord: "https://discord.gg/sPeQRD8JvY",
-    version: "0.6.0",
+    version: "0.8.1",
     telechargement: "",   // lien direct vers l'installateur ; vide = le bouton mène au Discord
     video: "video/guide-installation.mp4",   // vide = « La vidéo arrive bientôt »
     affiche: "video/guide-installation.jpg",
     sousTitres: "",       // déjà incrustés dans l'image de la vidéo
-    pasEncoreTeste: true  // false quand ZYLN a été essayé sur de vrais PC
+    pasEncoreTeste: true  // false quand ZYLN a été essayé sur de vrais PC Windows 10
   };
   // ========================
   const $ = s => document.querySelector(s);
@@ -430,9 +433,10 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
     ["C'est quoi le code PC ?", "Un code propre à ton ordinateur, affiché au premier lancement. Tu l'envoies à ZYLO ou à ZYLN sur Discord, ou dans un ticket du salon #🎫・ᴛɪᴄᴋᴇᴛ, et tu reçois une clé qui marche sur ce PC."],
     ["Je dois redemander une clé après une réinitialisation ?", "Normalement non : le code est lié à ta carte mère, donc ta clé doit rester valable. Si tu changes de carte mère ou de PC, il t'en faudra une nouvelle."],
     ["Pourquoi Windows affiche un avertissement ?", "Parce que ZYLN n'est pas signé avec un certificat payant. Windows prévient pour tout logiciel qu'il ne connaît pas. Prends l'installateur uniquement sur notre Discord."],
-    ["Est-ce que je risque un bannissement ?", "ZYLN n'injecte rien dans les jeux et ne touche ni à leur mémoire ni aux anti-triches. Pour Fortnite, il change le fichier d'options vidéo et une priorité de Windows. À notre connaissance, Epic n'a pas publié d'avis sur cette priorité : elle est facultative."],
-    ["Ça marche sur Windows 10 ?", "Non. L'installateur demande Windows 11 en 64 bits."],
+    ["Est-ce que je risque un bannissement ?", "ZYLN n'injecte rien dans les jeux et ne touche ni à leur mémoire ni aux anti-triches. Pour Fortnite, il change son fichier d'options, le profil NVIDIA du jeu et une priorité de Windows. À notre connaissance, Epic n'a pas publié d'avis sur cette priorité : elle est facultative."],
+    ["Ça marche sur Windows 10 ?", "Oui, à partir de la version 2004, en 64 bits. Si ton Windows est plus ancien, passe d'abord par Windows Update. Deux réglages n'existent que sur Windows 11 : le timer à 0,5 ms et les jeux en fenêtre optimisés. ZYLN n'y touche pas sur Windows 10."],
     ["Et avec une carte AMD ou Intel ?", "L'analyse, les réglages Windows et le mode Live ne dépendent pas de la marque. Les couleurs compétition demandent une carte NVIDIA, et l'alerte de température peut manquer sur les cartes AMD et Intel."],
+    ["Mon antivirus est-il désactivé ?", "Non. Defender et le pare-feu restent actifs. ZYLN ajoute seulement une exception pour les fichiers ouverts par le jeu, et l'annonce avant de l'appliquer."],
     ["ZYLN doit rester ouvert ?", "Pour les clips, les couleurs et la surveillance, oui. Il se range près de l'horloge et peut démarrer avec Windows. Les autres réglages restent en place même s'il est fermé."],
     ["Comment tout annuler ?", "Page Rapport, puis « Tout restaurer ». Fais-le avant de désinstaller ZYLN. Seuls les nettoyages, fichiers temporaires et cache de Discord, ne s'annulent pas."],
     ["Ça fonctionne avec d'autres jeux que Fortnite ?", "Oui pour l'analyse, les clips, les FPS des jeux DirectX et le mode Live. Les réglages propres au jeu n'existent que pour Fortnite."]
@@ -446,7 +450,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   $("#adresse").textContent = CONFIG.discord.replace(/^https?:\/\//, "");
   $("#version").textContent = CONFIG.version;
   $("#jeune").hidden = !CONFIG.pasEncoreTeste;
-  if (CONFIG.telechargement) { $("#dl").href = CONFIG.telechargement; $("#dl").textContent = "Télécharger pour Windows 11"; }
+  if (CONFIG.telechargement) { $("#dl").href = CONFIG.telechargement; $("#dl").textContent = "Télécharger pour Windows 10 et 11"; }
   if (CONFIG.video) {
     const v = Object.assign(document.createElement("video"), { controls: true, playsInline: true, preload: "metadata", poster: CONFIG.affiche, src: CONFIG.video });
     v.setAttribute("aria-label", "Vidéo de présentation de ZYLN");
