@@ -3,549 +3,453 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zyln Optimiseur</title>
-<meta name="claude:search" content="Site de Zyln Optimiseur, un logiciel Windows pour joueurs qui diagnostique le PC, l'optimise de façon réversible et règle Fortnite comme les pros, avec mesure des FPS avant et après. On y lit à quoi sert chaque fonction, la sécurité, le guide d'installation, la licence à vie et une FAQ, puis on télécharge l'installateur. Page sombre bleu nuit et néon avec des écrans de l'appli, comme une page produit de logiciel gaming.">
-<meta name="description" content="Zyln Optimiseur analyse ton PC, règle Windows et Fortnite comme les pros, mesure le vrai gain de FPS et peut tout remettre comme avant en 1 clic. Licence à vie à 20 €.">
-<meta property="og:title" content="Zyln Optimiseur">
-<meta property="og:description" content="Ton PC de jeu réglé comme les pros, en 1 clic, et tout revient comme avant quand tu veux. Licence à vie à 20 €.">
-<meta property="og:image" content="img/accueil.webp">
-<link rel="icon" href="logo.svg?v=097" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>ZYLN by ZYLO</title>
+<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
+<meta name="description" content="ZYLN analyse ton PC Windows 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. Gratuit.">
+<meta property="og:title" content="ZYLN by ZYLO">
+<meta property="og:description" content="Ton PC réglé pour le jeu et le live. Gratuit, pour Windows 11.">
+<meta property="og:image" content="https://zylnfn.github.io/zyln/img/partage.jpg">
+<link rel="icon" href="img/icone.png" type="image/png">
 <style>
-:root{color-scheme:dark;--bg:#0a1128;--deep:#060b1d;--card:#0e1838;--line:#1e2d5e;--ink:#e8eefc;--mute:#a3b2d8;--cyan:#22d3ee;--blue:#3b82f6;--indigo:#6366f1;--ok:#34d399;--grad:linear-gradient(90deg,#22d3ee,#3b82f6 45%,#6366f1)}
+@font-face{font-family:Knewave;src:url(fonts/Knewave-Regular.ttf);font-display:swap}
+@font-face{font-family:Saira;font-weight:400;src:url(fonts/SairaSemiCondensed-Regular.ttf);font-display:swap}
+@font-face{font-family:Saira;font-weight:600;src:url(fonts/SairaSemiCondensed-SemiBold.ttf);font-display:swap}
+@font-face{font-family:Saira;font-weight:700;src:url(fonts/SairaSemiCondensed-Bold.ttf);font-display:swap}
+:root{color-scheme:dark;--bg:#07030f;--deep:#140630;--line:#38206b;--violet:#6a10f0;--lilac:#cdb0ff;--pink:#e77bff;--ink:#f6f1ff;--mute:#bcaedb;--discord:#5865f2}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Sora,"Segoe UI",sans-serif;line-height:1.08;margin:0 0 .5em}
-h1{font-size:clamp(36px,5.2vw,58px);font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.6vw,44px);font-weight:700;letter-spacing:-.01em}
-h3{font-size:20px;font-weight:600}
-p{margin:0 0 1em}
-a{color:#7dd3fc}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Saira,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0 0 .5em;line-height:1.1;text-wrap:balance}
+h1,h2{font-family:Knewave,Impact,sans-serif;font-weight:400}
+h1{font-size:clamp(40px,5.4vw,68px);line-height:1.04}
+h2{font-size:clamp(32px,4vw,50px)}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--lilac)}
 img,video{max-width:100%;display:block}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-.band{padding-block:clamp(60px,8vw,110px)}
-.alt{background:linear-gradient(180deg,var(--deep),var(--bg))}
-.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:62ch}
-.k{display:inline-block;font-size:15px;font-weight:600;color:var(--cyan);margin-bottom:12px}
-.small{font-size:14px;color:var(--mute)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid transparent;white-space:nowrap;transition:box-shadow .2s,transform .2s}
-.btn svg{flex:none;width:20px;height:20px}
-.btn.main{background:var(--grad);color:#fff;box-shadow:0 8px 34px -8px #3b82f6}
-.btn.main:hover{box-shadow:0 10px 46px -6px #22d3ee;transform:translateY(-1px)}
-.btn.ghost{color:var(--ink);border-color:#2b3d78;background:#0e183899}
-.btn.ghost:hover{border-color:var(--cyan)}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+svg{flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(60px,8vw,112px)}
+.deep{background:var(--deep)}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--mute)}
+.small{font-size:15px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 
-header{position:sticky;top:0;z-index:20;background:#0a1128e8;backdrop-filter:blur(10px);border-bottom:1px solid #18254f}
-nav{display:flex;align-items:center;gap:22px;min-height:66px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 18px Sora,sans-serif;margin-right:auto}
-.brand img{width:36px;height:36px}
-.links{display:flex;gap:20px}
-.links a{color:var(--mute);text-decoration:none;font-weight:500;font-size:15px}
-.links a:hover{color:#fff}
-nav .btn{min-height:42px;padding:0 20px;font-size:15px}
-@media(max-width:980px){.links{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:8px 26px;border-radius:12px;font:700 18px/1.2 Saira,sans-serif;text-decoration:none;color:#fff;border:2px solid transparent;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn svg{width:26px;height:26px;fill:currentColor}
+.dis{background:var(--discord)}
+.line{border-color:#7f4be0;background:#0d0520cc}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 20px}
 
-.hero{overflow:hidden;background:radial-gradient(55% 70% at 80% 30%,#4f46e555,transparent 70%),radial-gradient(40% 50% at 5% 10%,#0891b233,transparent 70%),var(--bg)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center;padding-block:clamp(44px,6vw,84px)}
-@media(max-width:940px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#22d3ee14;border:1px solid #22d3ee44;color:#a5f3fc;font-size:14px;font-weight:500;margin-bottom:22px}
-.tag i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 18px}
-.trust{display:flex;flex-wrap:wrap;gap:8px}
-.trust span{display:inline-flex;gap:6px;align-items:center;padding:5px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;color:#cfdcff}
-.trust span::before{content:"✓";color:var(--ok);font-weight:700}
-.shot{border-radius:16px;overflow:hidden;border:1px solid #2e3f80;box-shadow:0 40px 90px -35px #000,0 0 90px -25px #6366f1aa;background:var(--bg)}
+header{position:sticky;top:0;z-index:9;background:#07030ff2;border-bottom:1px solid #2a1557}
+nav{display:flex;align-items:center;gap:22px;min-height:72px}
+nav>a:first-child{margin-right:auto}
+nav>a:first-child img{height:62px;width:auto}
+.links{display:flex;gap:22px}
+.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}
+.links a:hover{color:var(--pink)}
+nav .btn{min-height:46px;padding:6px 18px;font-size:16px}
+nav .btn svg{width:22px;height:22px}
+@media(max-width:960px){.links{display:none}}
+
+.hero{position:relative;overflow:hidden;background:#07030f}
+.hero .art{position:absolute;inset:0 0 0 auto;width:min(56%,900px);height:100%;object-fit:cover;object-position:50% 22%;-webkit-mask:linear-gradient(90deg,transparent,#000 30%);mask:linear-gradient(90deg,transparent,#000 30%)}
+.hero .wrap{position:relative;min-height:min(700px,calc(100vh - 72px));display:flex;flex-direction:column;justify-content:center;padding-block:56px}
+.hero .wrap>*{max-width:600px}
+.hero ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:600}
+.tick li,.hero li{display:flex;gap:10px;align-items:flex-start}
+.tick li::before,.hero li::before{content:"";flex:none;width:20px;height:20px;margin-top:4px;background:var(--pink);clip-path:polygon(8% 52%,24% 38%,40% 56%,78% 10%,96% 24%,42% 90%)}
+@media(max-width:760px){
+ .hero .art{position:static;width:100%;height:min(80vw,420px);-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
+ .hero .wrap{min-height:0;padding-block:4px 48px}
+}
+
+.shot{margin:0}
+.shot button{display:block;width:100%;padding:0;border:2px solid #6d35d8;border-radius:14px;overflow:hidden;background:#0a0517;cursor:zoom-in;box-shadow:0 0 70px -14px #7a1cffaa}
 .shot img{width:100%;height:auto}
-.note{margin-top:10px;font-size:13.5px;color:#8a99c2;text-align:center}
+figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 
-.facts{border-block:1px solid #18254f;background:var(--deep)}
-.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:28px}
-.facts b{display:block;font:700 24px Sora,sans-serif;color:#fff}
-.facts span{color:var(--mute);font-size:15px}
-@media(max-width:760px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.use{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
+.use dl{margin:28px 0 0;display:grid;gap:18px}
+.use dt{font-weight:700;font-size:20px}
+.use dd{margin:2px 0 0;color:var(--mute)}
 
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:38px}
-@media(max-width:820px){.three{grid-template-columns:minmax(0,1fr)}}
-.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.box .n{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font:800 20px Sora,sans-serif;background:var(--grad);margin-bottom:16px;box-shadow:0 0 24px -6px var(--blue)}
-.box p{color:var(--mute);margin:0}
+.film{background:var(--violet)}
+.film h2,.film p{color:#fff}
+.film .lead{color:#f0e4ff}
+.screen{position:relative;border-radius:16px;overflow:hidden;background:#07030f;aspect-ratio:16/9;margin-top:30px}
+.screen>*{width:100%;height:100%;object-fit:cover}
+.screen p{position:absolute;inset:auto 0 0;height:auto;max-width:none;margin:0;padding:18px 24px;background:#07030fe6;font-weight:600;font-size:clamp(16px,2vw,22px)}
 
-.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center;margin-top:clamp(56px,7vw,96px)}
-.feat.rev{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.feat.rev .txt{order:2}
-@media(max-width:900px){.feat,.feat.rev{grid-template-columns:minmax(0,1fr)}.feat.rev .txt{order:0}}
-.feat h3{font-size:clamp(24px,2.6vw,32px);font-weight:700}
-.feat .txt>p{color:var(--mute)}
-.why{list-style:none;padding:0;display:grid;gap:12px;margin:20px 0 0}
-.why li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px}
-.why li::before{content:"";width:22px;height:22px;margin-top:2px;border-radius:7px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat,linear-gradient(135deg,#22d3ee,#6366f1)}
-.why b{color:#fff}
-.why span{color:var(--mute)}
-.honest{margin-top:18px;padding:14px 16px;border-radius:12px;background:#22d3ee0f;border:1px solid #22d3ee33;color:#cfe9f5;font-size:15px}
+.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:clamp(56px,7vw,100px)}
+.feat:nth-of-type(even) .shot{order:-1}
+.feat:nth-of-type(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.feat h3{font-size:clamp(26px,2.8vw,34px)}
+.feat p,.tick span{color:var(--mute)}
+.tick{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.tick b{color:var(--ink)}
+.note{margin-top:18px;padding:14px 18px;border-radius:10px;background:#241049;color:#e6d9ff!important;font-size:16px}
+@media(max-width:900px){.use,.feat,.feat:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.feat:nth-of-type(even) .shot{order:0}}
 
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:38px}
-.mod{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:border-color .2s,box-shadow .2s}
-.mod:hover{border-color:#6366f188;box-shadow:0 0 40px -16px var(--indigo)}
-.mod .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px}
-.mod .ic svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.mod h3{font-size:18px}
-.mod p{color:var(--mute);margin:0;font-size:15.5px}
+.path{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.path li{background:#2b1160;padding:24px 22px 24px 40px;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 50%,calc(100% - 20px) 100%,0 100%,20px 50%)}
+.path li:last-child{background:var(--violet)}
+.path b{display:block;font-size:20px;margin-bottom:4px}
+.path span{color:#e0d2fb;font-size:16px}
+@media(max-width:860px){.path{grid-template-columns:minmax(0,1fr)}.path li{clip-path:none;padding:18px 20px}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin-top:60px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.never{list-style:none;margin:0;padding:0}
+.never li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;gap:14px}
+.never li::before{content:"";flex:none;width:18px;height:18px;margin-top:5px;background:#ff6f91;clip-path:polygon(18% 0,50% 32%,82% 0,100% 18%,68% 50%,100% 82%,82% 100%,50% 68%,18% 100%,0 82%,32% 50%,0 18%)}
 
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:38px;position:relative}
-.steps::before{content:"";position:absolute;left:28px;right:28px;top:27px;height:2px;background:linear-gradient(90deg,var(--cyan),var(--ok))}
-.step{position:relative;padding-right:18px}
-.step .n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:2px solid var(--cyan);font:700 20px Sora,sans-serif;box-shadow:0 0 24px -6px var(--cyan);margin-bottom:16px}
-.step:last-child .n{border-color:var(--ok);box-shadow:0 0 24px -6px var(--ok)}
-.step p{color:var(--mute);font-size:15.5px}
-@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr);gap:22px}.steps::before{left:27px;right:auto;top:28px;bottom:28px;width:2px;height:auto;background:linear-gradient(180deg,var(--cyan),var(--ok))}.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px}.step .n{grid-row:span 2;margin:0}}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:64px;align-items:start}
-@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
-.never{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.never li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
-.never li svg{width:20px;height:20px;flex:none;margin-top:3px;color:#f87171}
-.restore{border-radius:18px;padding:26px;background:radial-gradient(120% 120% at 0 0,#34d39922,transparent 60%),var(--card);border:1px solid #34d39955}
-.restore code{background:#060c1f;padding:2px 8px;border-radius:6px;font-size:14px;overflow-wrap:anywhere}
+.save{background:var(--violet);color:#fff}
+.save .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px);align-items:center}
+.save p{font-size:19px;color:#f3eaff}
+.save ul{margin:0;padding:24px 24px 24px 44px;background:#07030f;border-radius:16px;display:grid;gap:8px}
+.save li::marker{color:var(--pink)}
+@media(max-width:860px){.save .wrap{grid-template-columns:minmax(0,1fr)}}
 
-.duo{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:20px;align-items:center}
-@media(max-width:620px){.duo{grid-template-columns:minmax(0,1fr)}}
-.phone{justify-self:center;width:min(260px,100%);border-radius:26px;padding:7px;background:#000;border:1px solid #2e3f80;box-shadow:0 0 80px -20px #8b5cf6aa}
-.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#081022}
+.guide{list-style:none;padding:0;margin:36px 0 0;counter-reset:g;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px)}
+.guide li{counter-increment:g;display:grid;grid-template-columns:56px minmax(0,1fr);grid-template-rows:auto 1fr;padding:22px 0;border-top:1px solid var(--line)}
+.guide li::before{content:counter(g);font:400 40px/1 Knewave,sans-serif;color:var(--pink);grid-row:span 2}
+.guide b{font-size:20px}
+.guide span{color:var(--mute)}
+@media(max-width:860px){.guide{grid-template-columns:minmax(0,1fr)}}
+.open{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:48px}
+.key{display:grid;gap:14px}
+.key div{padding:22px;border-radius:14px;background:#0a0517;border:1px solid var(--line)}
+.key div:nth-child(2){background:var(--discord);border-color:var(--discord)}
+.key b{display:flex;gap:10px;align-items:center;font-size:19px}
+.key svg{width:26px;height:26px;fill:#fff}
+.key p{margin:6px 0 0;color:#ded0f8}
+.key div:nth-child(2) p{color:#fff}
+@media(max-width:860px){.open{grid-template-columns:minmax(0,1fr)}}
 
-.price{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:38px}
-@media(max-width:860px){.price{grid-template-columns:minmax(0,1fr)}}
-.plan{border-radius:24px;padding:clamp(22px,3vw,34px);border:1px solid var(--indigo);box-shadow:0 0 80px -30px var(--indigo);background:linear-gradient(160deg,#1a2a66,#121a46 55%,#1d1240)}
-.pill{display:inline-block;font-size:13px;font-weight:700;padding:5px 14px;border-radius:999px;background:var(--grad);color:#fff}
-.amount{display:flex;align-items:baseline;flex-wrap:wrap;gap:12px;margin:16px 0 6px}
-.amount b{font:800 clamp(56px,7vw,78px) Sora,sans-serif;line-height:1;color:#fff;text-shadow:0 0 40px #22d3ee66}
-.amount small{font-size:18px;color:var(--mute);font-weight:600}
-.plan ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px}
-.plan li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
-.plan li::before{content:"";width:20px;height:20px;margin-top:2px;border-radius:50%;background:#34d39933 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='%2334d399' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
-.plan .btn{width:100%;white-space:normal;text-align:center}
-.cmp{display:grid;gap:12px;margin-top:16px}
-.cmp div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
-.cmp b{font-size:16px}
-.cmp span{color:var(--mute);font-size:15px;grid-column:1}
-.cmp em{grid-row:1/3;grid-column:2;font-style:normal;font-weight:700;color:var(--ok)}
+.free{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.free strong{display:block;font:400 clamp(72px,10vw,132px)/1 Knewave,sans-serif;color:var(--pink);margin-bottom:12px}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.vs>*{padding:15px 18px;border-bottom:1px solid var(--line)}
+.vs b{font-size:19px}
+.vs>:nth-child(odd){color:var(--mute)}
+.vs>:nth-child(even){background:#240d52}
+@media(max-width:860px){.free{grid-template-columns:minmax(0,1fr)}}
 
-.guide{list-style:none;padding:0;margin:38px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;counter-reset:g}
-.guide li{counter-increment:g;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
-.guide li::before{content:counter(g);position:absolute;top:16px;right:20px;font:800 34px Sora,sans-serif;color:#22d3ee40}
-.guide b{display:block;font:600 18px Sora,sans-serif;margin-bottom:6px;padding-right:40px}
-.guide span{color:var(--mute);font-size:15.5px}
-.req{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.req span{padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:#cfdcff;font-size:14px;background:var(--card)}
-
-.faqs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 16px;margin-top:30px;align-items:start}
-@media(max-width:860px){.faqs{grid-template-columns:minmax(0,1fr)}}
-.faqs>div{display:grid;gap:10px}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px}
-summary{cursor:pointer;list-style:none;padding:17px 50px 17px 20px;font-weight:600;position:relative;min-height:44px}
+.faqs{columns:2;column-gap:clamp(28px,5vw,72px);margin-top:26px}
+@media(max-width:860px){.faqs{columns:1}}
+details{break-inside:avoid;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:17px 40px 17px 0;font-weight:600;font-size:18px;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--cyan)}
+summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:28px;line-height:1.3;color:var(--pink)}
 details[open] summary::after{content:"–"}
-details div{padding:0 20px 18px;color:var(--mute)}
-.faqh{font-weight:600;color:var(--cyan);margin:16px 0 0}
+details p{color:var(--mute)}
 
-.dl{background:radial-gradient(60% 90% at 50% 100%,#4f46e555,transparent 70%),var(--deep);text-align:center}
-.dl img.big{width:120px;height:120px;margin:0 auto 22px;filter:drop-shadow(0 0 30px #8b5cf6aa)}
-.dl .lead{margin:0 auto}
-.dl .cta,.dl .req{justify-content:center}
+.join{background:var(--discord);color:#fff}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.join p{color:#fff;font-size:19px}
+.join .btn{background:#fff;color:#3440c4;min-height:64px;font-size:21px}
+.join .logo{width:clamp(130px,22vw,280px);height:auto;fill:#fff;transform:rotate(-8deg)}
+@media(max-width:640px){.join .wrap{grid-template-columns:minmax(0,1fr)}.join .logo{order:-1}}
+.dl .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.dl img{width:clamp(200px,28vw,360px);height:auto}
+@media(max-width:760px){.dl .wrap{grid-template-columns:minmax(0,1fr)}}
 
-footer{border-top:1px solid #18254f;background:var(--deep);padding-block:30px;color:var(--mute);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}
-footer .brand{font-size:15px}
-footer .brand img{width:26px;height:26px}
-footer a{color:var(--mute)}
-footer p{flex-basis:100%;margin:6px 0 0}
+footer{border-top:1px solid #2a1557;padding-block:30px;font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 26px}
+footer a{color:var(--ink);padding:8px 0}
+footer p{flex-basis:100%;max-width:100ch;margin:8px 0 0}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:94vh;margin:auto}
+dialog::backdrop{background:#040109ee}
+dialog div{overflow:auto;max-height:84vh;max-width:96vw;border-radius:12px}
+dialog img{max-width:none;width:max(92vw,820px);max-height:none}
+@media(min-width:1000px){dialog img{width:min(92vw,1280px)}}
+dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol></svg>
 
-<header>
-  <div class="wrap">
-    <nav>
-      <a class="brand" href="#top"><img src="logo.svg?v=097" alt="">Zyln Optimiseur</a>
-      <div class="links">
-        <a href="#a-quoi-ca-sert">À quoi ça sert</a>
-        <a href="#fonctions">Fonctions</a>
-        <a href="#securite">Sécurité</a>
-        <a href="#prix">Prix</a>
-        <a href="#guide">Guide</a>
-        <a href="#faq">FAQ</a>
-      </div>
-      <a class="btn main" href="#prix">Acheter · 20 €</a>
-    </nav>
-  </div>
-</header>
+<header><div class="wrap"><nav aria-label="Menu principal">
+  <a href="#top"><img src="img/logo.webp" width="760" height="706" alt="ZYLN by ZYLO Optimisation, retour en haut"></a>
+  <div class="links"><a href="#a-quoi-ca-sert">À quoi ça sert</a><a href="#video">Vidéo</a><a href="#fonctions">Fonctions</a><a href="#securite">Sécurité</a><a href="#guide">Installation</a><a href="#faq">FAQ</a></div>
+  <a class="btn dis" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Discord</a>
+</nav></div></header>
 
 <main id="top">
 <section class="hero">
+  <img class="art" src="img/zylo.webp" width="1140" height="1296" alt="Personnage masqué de ZYLO, yeux lumineux, entouré d'éclairs violets et de cartes à jouer">
   <div class="wrap">
-    <div>
-      <div class="tag"><i></i>Version <span class="ver">0.9.16</span> · Windows 10 et 11</div>
-      <h1>Ton PC de jeu réglé comme celui d'un pro, en 1 clic.</h1>
-      <p class="lead">Zyln Optimiseur analyse ton PC, règle Windows, ta carte graphique et Fortnite pour des FPS plus stables et moins de latence, puis te montre le vrai gain en chiffres. Et si tu changes d'avis, tout revient comme avant en 1 clic.</p>
-      <div class="cta">
-        <a class="btn main" href="#prix">Licence à vie · 20 €</a>
-        <a class="btn ghost dl-link" href="https://github.com/Zylnfn/zyln/releases/latest">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-          Télécharger
-        </a>
-      </div>
-      <div class="trust"><span>100 % réversible</span><span>Anti-triche respecté</span><span>Mises à jour incluses</span></div>
-    </div>
-    <figure style="margin:0">
-      <div class="shot"><img src="img/accueil.webp" width="1400" height="900" alt="Accueil de Zyln Optimiseur : profil Compétitif appliqué, santé du PC, nettoyage RAM automatique et FPS mesurés avant et après"></div>
-      <figcaption class="note">L'accueil de Zyln. Sur les écrans de cette page, les chiffres sont des exemples : chez toi, ce sont ceux de ton PC.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="facts">
-  <div class="wrap">
-    <div><b>20 € à vie</b><span>Pas d'abonnement</span></div>
-    <div><b>Mises à jour</b><span>Toutes incluses, en 1 clic</span></div>
-    <div><b>Suivi complet</b><span>Une vraie personne t'aide</span></div>
-    <div><b>1 clic</b><span>Pour optimiser, 1 clic pour annuler</span></div>
-  </div>
-</section>
-
-<section class="band" id="a-quoi-ca-sert">
-  <div class="wrap">
-    <span class="k">À quoi sert Zyln ?</span>
-    <h2>Windows n'est pas réglé pour jouer. Zyln le fait à ta place.</h2>
-    <p class="lead">Par défaut, Windows économise l'énergie, lance des dizaines d'applis en fond, affiche des pubs et envoie de la télémétrie. Ta souris a de l'accélération et Fortnite n'est pas réglé comme chez les pros. Résultat : des FPS qui chutent en plein combat, des micro-saccades et de la latence. Tout régler à la main prend des heures, avec des tutos parfois dangereux. Zyln le fait proprement, en t'expliquant chaque réglage.</p>
-    <div class="three">
-      <div class="box"><div class="n">1</div><h3>Il analyse ton PC</h3><p>Processeur, carte graphique, RAM et XMP / EXPO, écran, souris, pilotes, Windows. Zyln te dit ce qui va bien et ce qui te fait perdre des FPS.</p></div>
-      <div class="box"><div class="n">2</div><h3>Il règle ce qui compte</h3><p>Seulement les réglages utiles pour TON matériel. Chacun dit ce qu'il change, pourquoi, et ce que tu peux honnêtement en attendre.</p></div>
-      <div class="box"><div class="n">3</div><h3>Il te prouve le résultat</h3><p>Zyln mesure tes FPS, ton 1 % low et tes saccades avant et après, dans le même jeu. Des chiffres, pas des promesses.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="fonctions">
-  <div class="wrap">
-    <span class="k">Les fonctions phares</span>
-    <h2>Tout ce qu'il faut pour jouer mieux, expliqué simplement</h2>
-
-    <div class="feat">
-      <div class="txt">
-        <h3>Setup Pro Fortnite</h3>
-        <p>Les réglages d'un joueur compétitif, appliqués en 1 clic : Fortnite, Windows, carte graphique, réseau, souris et clavier. Le but : le plus de FPS possible, des FPS constants et la latence la plus basse.</p>
-        <ul class="why">
-          <li><div><b>Fortnite en profil Pro.</b> <span>Rendu Performance, 3D à 100 % pour une image nette, ombres et effets coupés, Reflex + Boost, plein écran fenêtré.</span></div></li>
-          <li><div><b>Windows et carte graphique à fond.</b> <span>Alimentation au maximum, pilote graphique en faible latence, réseau sans économies d'énergie.</span></div></li>
-          <li><div><b>Souris 1:1.</b> <span>Sans accélération, touches plus réactives, USB jamais mis en veille.</span></div></li>
-          <li><div><b>La checklist des pros.</b> <span>Souris à 1000 Hz, XMP / EXPO, écran à sa fréquence max, pilote à jour : Zyln te dit ce qui est OK et ce qu'il te reste à faire.</span></div></li>
-        </ul>
-      </div>
-      <div class="shot"><img src="img/setup-pro.webp" width="1400" height="810" loading="lazy" alt="Page Setup Pro Fortnite de Zyln avec les réglages pro en place, le mode partie automatique et la checklist des pros"></div>
-    </div>
-
-    <div class="feat rev">
-      <div class="txt">
-        <h3>Mode Performance+ pour Fortnite</h3>
-        <p>Le mode Performance de Fortnite, poussé plus loin. Chaque option est réglée pour la fluidité, en gardant une image nette.</p>
-        <ul class="why">
-          <li><div><b>FPS bloqués à 240 par défaut.</b> <span>Une limite stable donne des FPS constants, sans pics ni chutes. Tu peux choisir 144, 165, la fréquence de ton écran, ou aucune limite.</span></div></li>
-          <li><div><b>Plein écran fenêtré.</b> <span>Alt + Tab instantané, sans perdre en fluidité.</span></div></li>
-          <li><div><b>Sans risque pour ton compte.</b> <span>Seul ton fichier de réglages est modifié, exactement comme le fait le menu du jeu. Aucun fichier du jeu, aucun anti-triche touché.</span></div></li>
-        </ul>
-        <p class="honest">Au premier lancement, Fortnite recompile parfois ses shaders pendant 1 ou 2 parties : quelques saccades au début, puis tout devient fluide. C'est normal.</p>
-      </div>
-      <div class="shot"><img src="img/performance-plus.webp" width="1400" height="720" loading="lazy" alt="Page Mode Performance+ de Zyln avec la limite de FPS à 240 et les réglages appliqués"></div>
-    </div>
-
-    <div class="feat">
-      <div class="txt">
-        <h3>Mode partie et RAM nettoyée toute seule</h3>
-        <p>Tu n'as rien à faire pendant que tu joues : Zyln s'en occupe.</p>
-        <ul class="why">
-          <li><div><b>Mode partie automatique.</b> <span>Dès que Fortnite tourne : alimentation à fond, notifications coupées, mises à jour et indexation en pause, navigateurs et launchers derrière le jeu. Fortnite passe en priorité haute.</span></div></li>
-          <li><div><b>Nettoyage automatique de la RAM.</b> <span>Dès 50 % de RAM utilisée (réglable), Zyln rend à Windows la mémoire inutilisée des programmes de fond, pour éviter les chutes de FPS. Le résultat s'affiche sur l'accueil.</span></div></li>
-          <li><div><b>Jamais ce qui compte pour toi.</b> <span>Le jeu, Discord, OBS, ton son et tes clips ne sont jamais ralentis. Tout revient comme avant quand tu quittes la partie.</span></div></li>
-        </ul>
-      </div>
-      <div class="shot" style="max-width:480px;justify-self:center"><img src="img/ram.webp" width="430" height="480" loading="lazy" alt="Cartes de l'accueil de Zyln : santé du PC, nettoyage RAM auto actif dès 50 % et mode partie automatique prêt"></div>
-    </div>
-
-    <div class="feat rev">
-      <div class="txt">
-        <h3>Avant / après : la preuve en vrais chiffres</h3>
-        <p>Zyln mesure ton jeu avant d'optimiser, puis après, dans les mêmes conditions. Tu vois exactement ce que tu as gagné.</p>
-        <ul class="why">
-          <li><div><b>FPS moyens.</b> <span>Le nombre d'images par seconde, compté directement sur DirectX.</span></div></li>
-          <li><div><b>1 % et 0,1 % low.</b> <span>Tes FPS dans les moments les plus lourds. C'est ce qui se ressent le plus en combat.</span></div></li>
-          <li><div><b>Saccades par minute.</b> <span>Les petits freezes que tu ressens, comptés un par un.</span></div></li>
-          <li><div><b>Une image à partager.</b> <span>Ton résultat en image, prêt pour TikTok ou Discord.</span></div></li>
-        </ul>
-        <p class="honest">Un écart de moins de 3 % est affiché « pareil », jamais comme un gain. Un PC déjà bien réglé bouge peu, et Zyln te le dira honnêtement.</p>
-      </div>
-      <div class="shot"><img src="img/avant-apres.webp" width="1400" height="610" loading="lazy" alt="Comparatif avant / après de Zyln : FPS moyens, 1 % low, images régulières et saccades par minute"></div>
-    </div>
-
-    <div class="feat">
-      <div class="txt">
-        <h3>Zyln OS Pack : ton Windows en version joueur</h3>
-        <p>Ton Windows actuel transformé en Windows de joueur pro, sans rien réinstaller et sans télécharger de Windows modifié.</p>
-        <ul class="why">
-          <li><div><b>Applis inutiles retirées.</b> <span>Seulement celles livrées avec Windows (Actualités, Météo, Bing…). Tes applis à toi ne sont jamais touchées.</span></div></li>
-          <li><div><b>Arrière-plan allégé, zéro pub.</b> <span>Télémétrie au minimum, pubs et suggestions coupées dans Démarrer et la recherche.</span></div></li>
-          <li><div><b>Look Zyln.</b> <span>Mode sombre, accent bleu néon, barre des tâches épurée, fond d'écran Zyln. Ton ancien fond est gardé.</span></div></li>
-          <li><div><b>Ce qui reste intact.</b> <span>Windows Update, Defender, pare-feu, Xbox, Game Pass, manettes et anti-triche (EAC, BattlEye, Vanguard).</span></div></li>
-        </ul>
-      </div>
-      <div class="shot"><img src="img/os-pack.webp" width="1144" height="880" loading="lazy" alt="Page Zyln OS Pack avec les cinq parties à cocher et les garanties"></div>
-    </div>
-
-    <div class="feat rev">
-      <div class="txt">
-        <h3>Live et clips sans perdre de FPS</h3>
-        <p>Pour ceux qui streament sur TikTok, Twitch, Kick ou YouTube.</p>
-        <ul class="why">
-          <li><div><b>Mode Live, jeu d'abord.</b> <span>Ton jeu passe devant l'aperçu de TikTok LIVE Studio, qui est allégé et mesuré en direct.</span></div></li>
-          <li><div><b>Analyser mon live.</b> <span>12 secondes de mesure pendant ton live, puis Zyln te dit quoi régler, chiffres à l'appui.</span></div></li>
-          <li><div><b>Profils OBS prêts.</b> <span>NVENC, AMF, Quick Sync ou x264, adaptés à ta carte et à ta plateforme.</span></div></li>
-          <li><div><b>Clips en 1 touche.</b> <span>Alt + F10 garde tes 30 s à 5 min précédentes. Zyln enregistre seulement le jeu, et le jeu reste prioritaire sur l'enregistrement. Export TikTok vertical et Discord sous 10 Mo.</span></div></li>
-        </ul>
-      </div>
-      <div class="duo">
-        <div class="shot"><img src="img/live.webp" width="1400" height="1060" loading="lazy" alt="Page Live de Zyln avec le mode Live actif, TikTok LIVE Studio allégé et l'analyse du live"></div>
-        <div class="phone"><video src="demo.mp4" poster="demo-poster.jpg" controls muted playsinline loop preload="none" aria-label="Vidéo de présentation de Zyln Optimiseur"></video></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="modules">
-  <div class="wrap">
-    <span class="k">Et aussi</span>
-    <h2>Chaque partie de ton PC a sa page</h2>
-    <p class="lead">Tu peux tout faire en 1 clic, ou régler chaque chose toi-même. Chaque interrupteur explique ce qu'il fait.</p>
-    <div class="grid" id="mods"></div>
-  </div>
-</section>
-
-<section class="band alt" id="securite">
-  <div class="wrap">
-    <span class="k">Sécurité</span>
-    <h2>Rien n'est jamais laissé à moitié</h2>
-    <p class="lead">Beaucoup d'« optimiseurs » désactivent n'importe quoi et cassent Windows. Zyln suit le même protocole pour chaque réglage. Si Windows ne garde pas une valeur, tout le réglage est annulé.</p>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><div><h3>Point de restauration</h3><p>Zyln te propose un point de restauration Windows avant de toucher à quoi que ce soit.</p></div></div>
-      <div class="step"><div class="n">2</div><div><h3>Sauvegarde</h3><p>La valeur d'origine de chaque réglage est gardée, et le registre est exporté.</p></div></div>
-      <div class="step"><div class="n">3</div><div><h3>Application</h3><p>Seuls les réglages adaptés à ton matériel sont appliqués.</p></div></div>
-      <div class="step"><div class="n">✓</div><div><h3>Vérification</h3><p>La valeur est relue, puis notée dans l'Historique avec l'avant et l'après.</p></div></div>
-    </div>
-    <div class="two">
-      <div>
-        <h3 style="font-size:24px">Ce que Zyln ne fait jamais</h3>
-        <ul class="never" id="never"></ul>
-      </div>
-      <div class="restore">
-        <h3 style="font-size:24px">Tout remettre comme avant</h3>
-        <p>Le bouton <b>RESTAURER MON PC</b> annule tout, ou réglage par réglage. Il marche même depuis l'écran de connexion, sans licence.</p>
-        <p>Le Setup Pro, le Mode Performance+ et le Zyln OS Pack ont aussi leur propre bouton « Tout remettre comme avant ».</p>
-        <p>À la désinstallation, Zyln te propose de tout remettre comme avant.</p>
-        <p class="small" style="margin:0">Les sauvegardes sont rangées dans <code>C:\ProgramData\ZylnOptimiseur\securite</code>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="prix">
-  <div class="wrap">
-    <span class="k">Prix</span>
-    <h2>Un seul prix. Tout inclus. À vie.</h2>
-    <p class="lead">Pas d'abonnement, pas de version gratuite bridée, pas de pubs. Tu payes une fois et tu as tout, pour toujours.</p>
-    <div class="price">
-      <div class="plan">
-        <span class="pill">Licence à vie</span>
-        <div class="amount"><b id="prixVal">20 €</b><small>une seule fois</small></div>
-        <p class="small" style="margin:0">Tu reçois une clé personnelle qui commence par ZYLN-.</p>
-        <ul>
-          <li>Toutes les fonctions : Setup Pro, Performance+, OS Pack, Live, clips, avant / après</li>
-          <li>Toutes les mises à jour à venir, installées en 1 clic depuis l'appli</li>
-          <li>Suivi complet : une vraie personne t'aide à installer, régler et comprendre</li>
-          <li>Restauration complète à tout moment</li>
-          <li>Pas de compte à créer, aucune donnée envoyée</li>
-        </ul>
-        <a class="btn main buy" href="#contact">Acheter ma licence · 20 €</a>
-        <p class="small" id="contact" style="margin:14px 0 0;text-align:center">Pour acheter ou poser une question : <span id="contactText"></span></p>
-      </div>
-      <div>
-        <h3>Pourquoi Zyln plutôt que des tutos YouTube ?</h3>
-        <div class="cmp">
-          <div><b>Des heures de réglages</b><span>Zyln applique tout en 1 clic, adapté à ton PC.</span><em>1 clic</em></div>
-          <div><b>Des tweaks qui cassent Windows</b><span>Ici, rien de dangereux n'est désactivé, et tout est sauvegardé.</span><em>Sûr</em></div>
-          <div><b>« +200 FPS » promis</b><span>Zyln mesure ton vrai gain, chez toi, et l'affiche honnêtement.</span><em>Mesuré</em></div>
-          <div><b>Impossible de revenir en arrière</b><span>Un bouton remet tout exactement comme avant.</span><em>1 clic</em></div>
-          <div><b>Seul face aux problèmes</b><span>Le suivi complet est inclus dans ta licence.</span><em>Inclus</em></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="guide">
-  <div class="wrap">
-    <span class="k">Guide de démarrage</span>
-    <h2>De l'achat à ta première partie, en 10 minutes</h2>
-    <ol class="guide" id="guideList"></ol>
-    <div class="req"><span>Windows 10 (2004 ou plus) ou Windows 11</span><span>64 bits</span><span>Droits administrateur</span><span>Rien d'autre à installer</span><span>NVIDIA, AMD ou Intel</span></div>
-  </div>
-</section>
-
-<section class="band" id="faq">
-  <div class="wrap">
-    <span class="k">FAQ</span>
-    <h2>Toutes les réponses avant d'acheter</h2>
-    <div class="faqs" id="faqList"></div>
-  </div>
-</section>
-
-<section class="band dl" id="telecharger">
-  <div class="wrap">
-    <img class="big" src="logo.svg?v=097" alt="Logo Zyln Optimiseur">
-    <h2>Télécharger Zyln Optimiseur</h2>
-    <p class="lead">Version <span class="ver">0.9.16</span>. L'installateur contient le guide de démarrage, le contrat de licence et un désinstalleur qui remet tout comme avant. Une clé de licence est demandée au premier lancement.</p>
+    <h1>Ton PC réglé pour le jeu et le live</h1>
+    <p class="lead">ZYLN analyse ton PC, te propose les réglages utiles pour jouer et streamer, les applique quand tu dis oui, et sait les annuler.</p>
     <div class="cta">
-      <a class="btn main dl-link" href="https://github.com/Zylnfn/zyln/releases/latest">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-        Télécharger pour Windows
-      </a>
-      <a class="btn ghost" href="#prix">Acheter une licence · 20 €</a>
+      <a class="btn dis" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Rejoindre le Discord</a>
+      <a class="btn line" href="#guide">Voir comment l'installer</a>
     </div>
-    <div class="req"><span>Installateur d'environ 65 Mo</span><span>Mises à jour automatiques</span></div>
+    <ul><li>Gratuit</li><li>Windows 11, 64 bits</li><li>Réglages réversibles</li></ul>
   </div>
 </section>
+
+<section class="band deep" id="a-quoi-ca-sert"><div class="wrap use">
+  <div>
+    <h2>Un PC, une analyse, tes réglages</h2>
+    <p class="lead">Deux PC n'ont pas les mêmes besoins. ZYLN regarde d'abord le tien, puis te propose seulement ce qui a une raison d'être changé.</p>
+    <dl>
+      <div><dt>Il cherche ce qui freine</dt><dd>Écran réglé trop bas, économie d'énergie active, enregistrement en fond, processeur ou carte graphique au maximum.</dd></div>
+      <div><dt>Il t'explique, tu choisis</dt><dd>Chaque réglage dit ce qu'il change et pourquoi. Tu coches, tu décoches, puis tu appliques.</dd></div>
+      <div><dt>Il mesure au lieu de promettre</dt><dd>Tu compares tes FPS avant et après, dans le même jeu. Si rien n'a bougé, tu le vois aussi.</dd></div>
+    </dl>
+  </div>
+  <figure class="shot"><img src="img/accueil.webp" width="1280" height="830" alt="Accueil de ZYLN : bouton Analyser et optimiser, matériel du PC, FPS, températures et charge"><figcaption>L'accueil de ZYLN. Tous les écrans de cette page montrent des données de test, pas les résultats d'un vrai PC.</figcaption></figure>
+</div></section>
+
+<section class="band film" id="video"><div class="wrap">
+  <h2>ZYLN expliqué en vidéo</h2>
+  <p class="lead">Le tour complet du logiciel, avec une voix qui te guide de l'installation jusqu'à ton premier clip.</p>
+  <div class="screen" id="screen"><img src="img/partage.jpg" width="1280" height="720" alt=""><p>La vidéo arrive bientôt.</p></div>
+</div></section>
+
+<section class="band" id="fonctions"><div class="wrap">
+  <h2>Tout ce que ZYLN sait faire</h2>
+  <p class="lead">Chaque partie a sa page dans le logiciel. Touche une image pour l'agrandir.</p>
+
+  <article class="feat">
+    <div><h3>L'analyse et le plan de réglages</h3>
+      <p>Un bouton, et ZYLN passe en revue ton matériel et Windows. Tu reçois une liste triée : recommandé, facultatif, et à faire toi-même.</p>
+      <ul class="tick">
+        <li><div><b>Écran à sa vraie fréquence.</b> <span>Un écran 165 Hz resté à 60 Hz est repéré et corrigé.</span></div></li>
+        <li><div><b>Alimentation et mode Jeu.</b> <span>Remis dans le bon sens s'ils brident ton PC.</span></div></li>
+        <li><div><b>Démarrage plus léger.</b> <span>Tu vois ce qui se lance avec Windows et tu décides.</span></div></li>
+        <li><div><b>Mode simulation.</b> <span>Tout se déroule sans rien modifier, pour voir avant.</span></div></li>
+      </ul></div>
+    <figure class="shot"><img src="img/analyse.webp" width="1008" height="750" loading="lazy" alt="Plan de réglages : passer l'écran à 165 Hz et arrêter l'enregistrement permanent de Windows, avec la raison de chacun"></figure>
+  </article>
+
+  <article class="feat">
+    <div><h3>Fortnite, réglé à ta façon</h3>
+      <p>Affichage, résolution et limite de FPS se changent depuis ZYLN, jeu fermé. Un bouton remet tes réglages d'origine.</p>
+      <ul class="tick">
+        <li><div><b>Couleurs compétition.</b> <span>Des couleurs plus vives à 75 %, seulement pendant le jeu. Ton bureau reste normal. Cartes NVIDIA uniquement.</span></div></li>
+        <li><div><b>Visibles sur Discord.</b> <span>Un partage d'écran classique perd ces couleurs. Avec la fenêtre « ZYLN Partage », tes amis les voient.</span></div></li>
+        <li><div><b>Priorité haute automatique.</b> <span>Windows la redonne à Fortnite à chaque lancement, même après un redémarrage.</span></div></li>
+      </ul>
+      <p class="note">Cette priorité peut prendre un peu de processeur à Discord ou à ton live. Elle se retire en un clic.</p></div>
+    <figure class="shot"><img src="img/fortnite.webp" width="1040" height="660" loading="lazy" alt="Page Fortnite de ZYLN avec le mode d'affichage, la résolution et la limite de FPS"></figure>
+  </article>
+
+  <article class="feat">
+    <div><h3>Tes jeux au même endroit</h3>
+      <p>ZYLN retrouve tes jeux installés et les range en grandes cartes. Tu lances une partie d'ici, et tu peux changer l'image de chaque jeu.</p>
+      <ul class="tick">
+        <li><div><b>FPS en direct.</b> <span>Le jeu au premier plan est mesuré sans rien injecter dedans. Jeux DirectX.</span></div></li>
+        <li><div><b>Avant et après.</b> <span>La page Rapport garde tes deux mesures côte à côte.</span></div></li>
+      </ul></div>
+    <figure class="shot"><img src="img/jeux.webp" width="1040" height="710" loading="lazy" alt="Page Gaming de ZYLN avec cinq jeux présentés en cartes"></figure>
+  </article>
+
+  <article class="feat">
+    <div><h3>Le mode Live pour TikTok</h3>
+      <p>À activer juste avant ton live. Ton jeu passe devant, et tout revient comme avant quand tu le coupes.</p>
+      <ul class="tick">
+        <li><div><b>TikTok LIVE Studio allégé.</b> <span>Le chat, les cadeaux et les widgets passent en mode économie.</span></div></li>
+        <li><div><b>Même qualité de live.</b> <span>Le moteur vidéo du studio n'est jamais ralenti.</span></div></li>
+        <li><div><b>Zéro interruption.</b> <span>Notifications coupées et partage des mises à jour en pause.</span></div></li>
+      </ul></div>
+    <figure class="shot"><img src="img/live.webp" width="1040" height="775" loading="lazy" alt="Page Live de ZYLN avec le mode Live et la consommation de TikTok LIVE Studio"></figure>
+  </article>
+
+  <article class="feat">
+    <div><h3>Des clips en une touche, montés sur place</h3>
+      <p>Une belle action ? Appuie, et ZYLN garde les 30 secondes à 5 minutes qui viennent de passer.</p>
+      <ul class="tick">
+        <li><div><b>La touche que tu veux.</b> <span>Clavier, combinaison ou bouton de souris. Une notification et un petit son confirment.</span></div></li>
+        <li><div><b>Chaque son à part.</b> <span>Jeu, Discord, micro : baisse ou coupe celui que tu veux après coup.</span></div></li>
+        <li><div><b>Prêt à publier.</b> <span>Format vertical pour TikTok, ou moins de 10 Mo pour Discord.</span></div></li>
+        <li><div><b>Résolution étirée respectée.</b> <span>Le clip remplit l'image, sans bandes noires. De 1080p à 4K, de 30 à 144 images par seconde.</span></div></li>
+      </ul>
+      <p class="note">Enregistrer en continu coûte un peu de performance. ZYLN te laisse mesurer l'effet sur ton PC.</p></div>
+    <figure class="shot"><img src="img/clips.webp" width="1182" height="764" loading="lazy" alt="Éditeur de clips : découpe, volume de Fortnite, Discord et micro, export TikTok et Discord"></figure>
+  </article>
+
+  <article class="feat">
+    <div><h3>Les températures sous surveillance</h3>
+      <p>ZYLN compare la chaleur de tes composants à la limite donnée par leur constructeur, et te prévient quand tu t'en approches.</p>
+      <ul class="tick">
+        <li><div><b>Carte graphique.</b> <span>Lue directement dans son pilote.</span></div></li>
+        <li><div><b>Processeur.</b> <span>Affiché si HWiNFO, MSI Afterburner ou Core Temp est ouvert, ou avec certaines cartes mères ASUS.</span></div></li>
+        <li><div><b>Jamais d'invention.</b> <span>Sans capteur lisible, tu lis « Non disponible ».</span></div></li>
+      </ul></div>
+    <figure class="shot"><img src="img/temperatures.webp" width="1040" height="775" loading="lazy" alt="Page Protection thermique avec les températures du processeur et de la carte graphique"></figure>
+  </article>
+
+  <article class="feat">
+    <div><h3>Souris, clavier, casque, écran</h3>
+      <p>Ce qui est branché s'affiche tout seul, avec un accès direct au logiciel de la marque ou à sa page officielle.</p>
+      <ul class="tick">
+        <li><div><b>Souris AJAZZ compatibles.</b> <span>DPI et fréquence en hertz se règlent dans ZYLN, et tes valeurs d'origine peuvent être remises.</span></div></li>
+        <li><div><b>Autres marques.</b> <span>Les réglages fins, comme le Rapid Trigger, restent dans le logiciel du fabricant.</span></div></li>
+      </ul></div>
+    <figure class="shot"><img src="img/peripheriques.webp" width="1040" height="775" loading="lazy" alt="Page Mes périphériques : souris, clavier, casque, micro et écran reconnus"></figure>
+  </article>
+
+  <article class="feat">
+    <div><h3>Tes applis réinstallées en un clic</h3>
+      <p>Pratique après une réinitialisation : coche ce qu'il te faut, ZYLN les installe l'une après l'autre.</p>
+      <ul class="tick">
+        <li><div><b>Jeux.</b> <span>Epic Games, Steam, Riot Client, FiveM et Roblox.</span></div></li>
+        <li><div><b>Live, musique et voix.</b> <span>TikTok LIVE Studio, Deezer, Spotify et Discord.</span></div></li>
+        <li><div><b>Outil.</b> <span>KeySound, pour le son de tes touches.</span></div></li>
+        <li><div><b>Fichiers contrôlés.</b> <span>Chaque installateur est vérifié avant d'être lancé.</span></div></li>
+      </ul></div>
+    <figure class="shot"><img src="img/applications.webp" width="1040" height="775" loading="lazy" alt="Page Applications de ZYLN avec les logiciels à installer"></figure>
+  </article>
+</div></section>
+
+<section class="band deep" id="securite"><div class="wrap">
+  <h2>Chaque réglage peut revenir en arrière</h2>
+  <p class="lead">Aucun réglage n'est écrit sans que sa valeur d'origine soit gardée. Si une étape échoue, l'ancienne valeur est remise.</p>
+  <ol class="path">
+    <li><b>Sauvegarde</b><span>Ta valeur actuelle est enregistrée sur ton disque.</span></li>
+    <li><b>Écriture</b><span>Seul le réglage que tu as validé est changé.</span></li>
+    <li><b>Relecture</b><span>ZYLN vérifie que Windows l'a bien gardé.</span></li>
+    <li><b>Retour possible</b><span>Un par un, ou tout d'un coup, dans la page Rapport.</span></li>
+  </ol>
+  <div class="two">
+    <div><h3>Ce que ZYLN ne touche pas</h3>
+      <ul class="never"><li>Defender, le pare-feu et Windows Update.</li><li>Les anti-triches et la mémoire des jeux.</li><li>Les fichiers des jeux, sauf le fichier d'options vidéo de Fortnite, sauvegardé avant.</li><li>Tes pilotes : ZYLN n'en installe aucun.</li><li>TikTok LIVE Studio, Discord et Spotify, jamais fermés à ta place.</li></ul></div>
+    <div><h3>Ce qu'il faut savoir</h3>
+      <ul class="tick">
+        <li><div><b>Une seule exception.</b> <span>Le nettoyage des fichiers temporaires ne s'annule pas. ZYLN te demande une confirmation à part.</span></div></li>
+        <li><div><b>Tes données restent chez toi.</b> <span>ZYLN n'envoie rien de lui-même. Tes clips vont dans ton dossier Vidéos.</span></div></li>
+        <li><div><b>Internet sert à trois choses.</b> <span>L'image de tes jeux Epic, les applis que tu installes et les pages de fabricants que tu ouvres.</span></div></li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section class="band save" id="sauvegarde"><div class="wrap">
+  <div><h2>Avant d'installer, sauvegarde tes fichiers</h2>
+    <p>ZYLN se pose sur un Windows propre : on te demande de réinitialiser ton PC avant l'installation. <b>Cette réinitialisation peut effacer tout ce qu'il contient.</b></p>
+    <p>Copie ce que tu veux garder sur une clé USB, un disque externe ou un cloud, puis ouvre une ou deux copies pour vérifier. Windows propose aussi « Conserver mes fichiers », mais tes logiciels seront supprimés, et une copie ailleurs reste plus sûre.</p></div>
+  <ul><li>Photos, vidéos et clips</li><li>Documents et téléchargements</li><li>Mots de passe et favoris du navigateur</li><li>Réglages de jeux et de périphériques</li><li>Clé de récupération BitLocker, si ton disque est chiffré</li><li>Identifiants de tes comptes Epic, Steam, Riot et Microsoft</li></ul>
+</div></section>
+
+<section class="band" id="guide"><div class="wrap">
+  <h2>L'installation, étape par étape</h2>
+  <ol class="guide">
+    <li><b>Sauvegarde tes fichiers</b><span>Sur un support débranché du PC pendant la suite.</span></li>
+    <li><b>Réinitialise Windows</b><span>Paramètres, Système, Récupération, puis « Réinitialiser ce PC ». Garde un portable branché au secteur.</span></li>
+    <li><b>Récupère ZYLN</b><span>Rejoins le Discord pour avoir l'installateur.</span></li>
+    <li><b>Lance l'installateur</b><span>Windows peut afficher un avertissement, car le logiciel n'est pas signé. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</span></li>
+    <li><b>Envoie ton code PC</b><span>Au premier lancement, clique sur « Copier » à côté du code et envoie-le à ZYLO sur Discord.</span></li>
+    <li><b>Entre ta clé</b><span>Mets ton pseudo, colle la clé reçue, puis « Se connecter ».</span></li>
+    <li><b>Analyse ton PC</b><span>Clique sur « Analyser et optimiser », lis la liste et garde ce qui te convient.</span></li>
+    <li><b>Joue et compare</b><span>Mesure avant et après dans la page Rapport, dans le même jeu et la même situation.</span></li>
+  </ol>
+  <div class="open"><figure class="shot"><img src="img/connexion.webp" width="1400" height="896" loading="lazy" alt="Écran de connexion de ZYLN : pseudo, clé, code de ce PC avec le bouton Copier et le logo Discord"><figcaption>L'écran de connexion, avec un code d'exemple.</figcaption></figure>
+  <div class="key">
+    <div><b>Ton code PC</b><p>ZYLN l'affiche au démarrage. Il est propre à ton ordinateur.</p></div>
+    <div><b><svg aria-hidden="true"><use href="#discord"/></svg>Un message à ZYLO</b><p>Tu envoies ce code sur Discord et tu reçois ta clé en retour.</p></div>
+    <div><b>Ta clé personnelle</b><p>Elle ouvre ZYLN sur ce PC seulement, même sans Internet. Garde-la.</p></div>
+  </div></div>
+</div></section>
+
+<section class="band deep" id="prix"><div class="wrap free">
+  <div><strong>Gratuit</strong><p class="lead">Pas d'achat et pas d'abonnement. La clé sert à ouvrir ZYLN sur ton PC, elle ne se paie pas.</p></div>
+  <div class="vs">
+    <b>Avec un tuto au hasard</b><b>Avec ZYLN</b>
+    <span>Les mêmes réglages pour tout le monde</span><span>Une analyse de ton PC d'abord</span>
+    <span>« +200 FPS » dans le titre</span><span>Tes FPS mesurés, avant et après</span>
+    <span>Des protections de Windows coupées</span><span>Defender et pare-feu intacts</span>
+    <span>Difficile de revenir en arrière</span><span>Chaque réglage gardé et réversible</span>
+  </div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap">
+  <h2>Les questions qu'on se pose</h2>
+  <div class="faqs" id="faqs"></div>
+</div></section>
+
+<section class="band join" id="contact"><div class="wrap">
+  <div><h2>Viens sur le Discord</h2>
+    <p>C'est là que tu demandes ta clé, que tu poses tes questions et que tu signales un problème.</p>
+    <a class="btn" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Rejoindre le Discord</a>
+    <p class="small" style="margin:14px 0 0;color:#fff;font-size:16px" id="adresse">discord.gg/sPeQRD8JvY</p></div>
+  <a data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener" aria-label="Ouvrir le Discord de ZYLN"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><use href="#discord"/></svg></a>
+</div></section>
+
+<section class="band dl" id="telecharger"><div class="wrap">
+  <img src="img/logo.webp" width="760" height="706" loading="lazy" alt="Logo ZYLN by ZYLO Optimisation">
+  <div><h2>Obtenir ZYLN</h2>
+    <p class="lead">Version <span id="version"></span>, environ 160 Mo, pour Windows 11 en 64 bits. Rien d'autre à installer.</p>
+    <p class="note" id="jeune">ZYLN est tout jeune : il a passé ses tests automatiques, mais n'a pas encore été essayé sur un vrai PC Windows 11. Commence par le mode simulation et raconte-nous sur Discord.</p>
+    <div class="cta"><a class="btn dis" id="dl" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Demander l'installateur</a><a class="btn line" href="#sauvegarde">Relire la partie sauvegarde</a></div></div>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="logo.svg?v=097" alt="">Zyln Optimiseur</a>
-    <a href="#guide">Guide</a>
-    <a href="#faq">FAQ</a>
-    <a href="#telecharger">Télécharger</a>
-    <a href="contrat-licence.txt">Contrat de licence</a>
-    <p>© <span id="year">2026</span> Zyln Optimiseur. Aucun gain de FPS n'est garanti : les résultats dépendent de ton matériel et de ton jeu. Fortnite est une marque d'Epic Games. Zyln n'est pas affilié à Epic Games.</p>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <a href="#fonctions">Fonctions</a><a href="#guide">Installation</a><a href="#faq">FAQ</a><a data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener">Discord</a>
+  <p>© 2026 ZYLN by ZYLO Optimisation. Aucun gain de FPS n'est garanti : le résultat dépend de ton matériel et de ton jeu. Fortnite est une marque d'Epic Games. Les autres noms, logos et images de jeux appartiennent à leurs propriétaires. ZYLN n'est affilié ni à eux, ni à TikTok, ni à Discord.</p>
+</div></footer>
+
+<dialog id="zoom" aria-label="Image agrandie"><div><img alt=""></div><button class="btn" id="fermer">Fermer</button></dialog>
 
 <script>
 {
   // ====== À MODIFIER ======
   const CONFIG = {
-    prix: "20 €",
-    achat: "",      // lien de ta boutique (Gumroad, Lemon Squeezy…)
-    discord: "",    // lien d'invitation Discord
-    email: ""       // adresse de contact
+    discord: "https://discord.gg/sPeQRD8JvY",
+    version: "0.5.0",
+    telechargement: "",   // lien direct vers l'installateur ; vide = le bouton mène au Discord
+    video: "",            // ex. "video/zyln-presentation.mp4" ; vide = « La vidéo arrive bientôt »
+    affiche: "img/partage.jpg",
+    sousTitres: "",       // ex. "video/zyln-presentation.vtt"
+    pasEncoreTeste: true  // false quand ZYLN a été essayé sur de vrais PC
   };
   // ========================
-
   const $ = s => document.querySelector(s);
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-
-  const mods = [
-    ["Diagnostic PC", "Processeur, carte graphique, RAM et XMP / EXPO, carte mère, BIOS, stockage, TPM, Secure Boot, pilotes. Un verdict clair et un rapport exportable.", '<path d="M3 12h4l3-8 4 16 3-8h4"/>', "#06b6d4,#3b82f6"],
-    ["Optimiser en 1 clic", "Trois profils : Sûr, Équilibré ou Compétitif. Seuls les réglages adaptés à ton matériel sont appliqués. Mode tournoi en plus.", '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>', "#3b82f6,#6366f1"],
-    ["Fortnite 4:3 étiré", "Résolutions étirées sans bandes noires et sans passer par le panneau NVIDIA / AMD, écran à sa fréquence max, retour en 16:9 en 1 clic.", '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 12h10M7 12l2.5-2.5M7 12l2.5 2.5M17 12l-2.5-2.5M17 12l-2.5 2.5"/>', "#f97316,#ec4899"],
-    ["Couleurs Fortnite", "Saturation de la carte graphique en 3 intensités pour mieux voir les ennemis, avec aperçu avant / après.", '<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/>', "#ec4899,#8b5cf6"],
-    ["Windows", "Effets visuels, mode Jeu, captures Game DVR, graphismes Windows et plan d'alimentation.", '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/>', "#3b82f6,#2563eb"],
-    ["GPU NVIDIA et AMD", "Infos de ta carte et de son pilote, réglages 3D NVIDIA en faible latence, guides pas à pas NVIDIA et AMD Adrenalin.", '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="9" cy="12" r="3"/>', "#16a34a,#10b981"],
-    ["CPU / RAM", "Bridage du processeur, minuteur, tâches de fond, mémoire en attente mesurée avant et après.", '<rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4"/>', "#f97316,#ef4444"],
-    ["Souris & clavier", "Fréquence réelle de ta souris mesurée en Hz, accélération coupée, répétition des touches, raccourcis qui coupent le jeu désactivés.", '<rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v4"/>', "#06b6d4,#10b981"],
-    ["Réseau", "Carte réseau sans économies d'énergie et un vrai test des DNS (Cloudflare, Google, Quad9) sur ta connexion.", '<path d="M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0"/>', "#6366f1,#8b5cf6"],
-    ["Discord & Spotify", "Accélération matérielle, démarrage réduit et lancement avec Windows réglés pour qu'ils pèsent moins en jeu.", '<path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>', "#6366f1,#a855f7"],
-    ["Jeux", "Tes jeux Steam, Epic, Riot, Ubisoft, EA, GOG, Xbox et Rockstar détectés, avec mesure des FPS.", '<rect x="2" y="7" width="20" height="10" rx="5"/><path d="M7 12h3M8.5 10.5v3"/>', "#ef4444,#ec4899"],
-    ["Nettoyer mon PC", "Fichiers temporaires, programmes au démarrage, et réparations Windows (DISM, SFC, réseau) en arrière-plan.", '<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/>', "#f59e0b,#f97316"],
-    ["Historique", "Chaque modification notée : quand, la valeur avant et après, et si elle a bien été vérifiée.", '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', "#3b82f6,#06b6d4"],
-    ["Mise à jour automatique", "Zyln vérifie au lancement s'il existe une nouvelle version, te montre les nouveautés et l'installe en 1 clic.", '<path d="M3 12a9 9 0 0115-6.7L21 8M21 3v5h-5M21 12a9 9 0 01-15 6.7L3 16M3 21v-5h5"/>', "#10b981,#16a34a"],
-    ["Fonds d'écran Zyln", "Des fonds originaux dessinés à la taille de ton écran, appliqués en 1 clic. Ton ancien fond est gardé.", '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/>', "#8b5cf6,#ec4899"],
-    ["Astuces et recommandations", "Un scan complet qui te dit quoi améliorer, et des conseils concrets avec un raccourci vers le bon outil.", '<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3 11v2h6v-2a6 6 0 00-3-11z"/>', "#f59e0b,#eab308"]
-  ];
-  $("#mods").innerHTML = mods.map(([t, p, d, c]) => `<div class="mod"><div class="ic" style="background:linear-gradient(135deg,${c})"><svg viewBox="0 0 24 24">${d}</svg></div><h3>${t}</h3><p>${p}</p></div>`).join("");
-
-  const never = [
-    "Désactiver Defender, le pare-feu, le contrôle de compte ou Windows Update.",
-    "Toucher aux fichiers d'un jeu ou à un anti-triche (EAC, BattlEye, Vanguard).",
-    "Annoncer un gain de FPS inventé. Tu mesures toi-même avant et après.",
-    "Installer des pilotes à ta place : il t'envoie sur le site officiel.",
-    "Envoyer des informations sur ton PC sur Internet."
-  ];
-  $("#never").innerHTML = never.map(t => `<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg><span>${t}</span></li>`).join("");
-
-  const guide = [
-    ["Achète ta licence", "Tu reçois ta clé personnelle. Elle commence par ZYLN-. Garde-la précieusement."],
-    ["Télécharge l'installateur", "Clique sur « Télécharger » sur ce site. Le fichier fait environ 65 Mo."],
-    ["Lance l'installation", "Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires » puis « Exécuter quand même ». Si Edge demande confirmation, choisis « Conserver »."],
-    ["Connecte-toi", "Entre un pseudo et ta clé. Coche « Rester connecté » pour ne plus la retaper."],
-    ["Fais le diagnostic", "Diagnostic PC te montre en 1 minute ce qui va bien et ce qui te fait perdre des FPS."],
-    ["Mesure AVANT", "Dans Avant / après, joue 1 minute à ton jeu : Zyln note tes FPS de départ."],
-    ["Optimise", "Choisis un profil (Équilibré si tu hésites), puis Setup Pro ou Performance+ si tu joues à Fortnite. Accepte le point de restauration proposé."],
-    ["Mesure APRÈS et joue", "Refais la mesure dans le même jeu, au même endroit. Ensuite, laisse Zyln ouvert près de l'horloge : le mode partie et le nettoyage de la RAM s'occupent du reste."]
-  ];
-  $("#guideList").innerHTML = guide.map(([t, d]) => `<li><b>${t}</b><span>${d}</span></li>`).join("");
 
   const faq = [
-    ["Résultats", [
-      ["Combien de FPS je vais gagner ?", "Ça dépend de ton PC et de ton jeu. Sur un PC jamais réglé (RAM sans XMP / EXPO, Windows en mode économie, applis en fond, Fortnite en réglages par défaut), la différence se voit nettement, surtout sur le 1 % low et les saccades. Sur un PC déjà bien réglé, le gain peut être faible. Zyln ne promet aucun chiffre : il mesure ton vrai gain avant et après, et te le montre."],
-      ["Je joue à autre chose que Fortnite, ça sert ?", "Oui. Les profils, le diagnostic, Windows, carte graphique, CPU / RAM, souris, réseau, OS Pack, clips et avant / après marchent pour tous tes jeux. Le Setup Pro, le Mode Performance+, le 4:3 étiré, les couleurs et le mode partie automatique sont pensés pour Fortnite."],
-      ["Pourquoi mes FPS sont bloqués à 240 ?", "C'est la limite conseillée par le Mode Performance+ : des FPS constants sont plus agréables que des pics qui retombent. Tu peux la changer en 1 clic (144, 165, la fréquence de ton écran, ou sans limite)."]
-    ]],
-    ["Sécurité", [
-      ["Est-ce que je peux me faire bannir ?", "Zyln ne touche à aucun fichier de jeu, ni à la mémoire d'un jeu, ni aux anti-triche (EAC, BattlEye, Vanguard). Pour Fortnite, il modifie seulement ton fichier de réglages, exactement comme le fait le menu du jeu."],
-      ["Est-ce que ça peut casser mon PC ?", "Zyln ne désactive aucune protection de Windows et sauvegarde la valeur d'origine de chaque réglage avant de le changer. Il te propose aussi un point de restauration Windows. Si un réglage n'est pas gardé par Windows, il est annulé en entier."],
-      ["Comment tout annuler ?", "Le bouton RESTAURER MON PC remet tout comme avant, ou un seul réglage à la fois. Il marche même sans licence, depuis l'écran de connexion. Le désinstalleur te le propose aussi."],
-      ["Pourquoi Windows ou Edge affiche un avertissement ?", "Parce que Zyln est un logiciel récent, pas encore signé par un certificat payant. C'est courant pour les petits logiciels. Clique sur « Informations complémentaires » puis « Exécuter quand même » (ou « Conserver » dans Edge)."],
-      ["Pourquoi Zyln demande les droits administrateur ?", "Pour modifier des réglages système (alimentation, services, registre) et créer un point de restauration. Sans ces droits, Windows refuserait ces changements."]
-    ]],
-    ["Licence et mises à jour", [
-      ["Les 20 €, c'est vraiment à vie ?", "Oui. Tu payes une fois, sans abonnement. Toutes les fonctions et toutes les futures mises à jour sont incluses."],
-      ["C'est quoi le suivi complet ?", "Si tu bloques à l'installation, si un réglage ne te convient pas ou si tu as une question, tu écris et une vraie personne t'aide jusqu'à ce que ce soit réglé."],
-      ["Comment se font les mises à jour ?", "Au lancement, Zyln vérifie s'il existe une nouvelle version. Si oui, une fenêtre te montre les nouveautés et tu l'installes en 1 clic, sans te reconnecter."],
-      ["Je change de PC, je perds ma licence ?", "Ta licence est personnelle. Si tu changes de PC, contacte-nous et on s'en occupe."],
-      ["Zyln envoie-t-il mes données ?", "Non. Zyln fonctionne sans compte et n'envoie aucune information sur ton PC. Il se connecte seulement pour vérifier les mises à jour. Tes clips restent sur ton disque."]
-    ]],
-    ["Installation", [
-      ["Sur quels PC ça marche ?", "Windows 10 (version 2004 ou plus récente) et Windows 11, en 64 bits, avec une carte graphique NVIDIA, AMD ou Intel. Rien d'autre à installer."],
-      ["Zyln doit rester ouvert ?", "Pour le mode partie automatique et le nettoyage de la RAM, oui. Il se range près de l'horloge et prend très peu. Les réglages appliqués, eux, restent même si Zyln est fermé."],
-      ["Comment désinstaller ?", "Depuis Paramètres Windows › Applications, comme n'importe quel logiciel. Le désinstalleur te propose de tout remettre comme avant."]
-    ]]
+    ["Combien de FPS je vais gagner ?", "Personne ne peut te le dire d'avance. Un PC mal réglé peut y gagner, un PC déjà bien réglé bougera peu ou pas du tout. ZYLN ne promet aucun chiffre : il mesure chez toi, avant et après."],
+    ["Pourquoi réinitialiser mon PC avant ?", "Pour partir d'un Windows propre, sans restes d'anciens optimiseurs ni logiciels oubliés. C'est l'étape qui peut effacer tes fichiers, alors fais ta sauvegarde d'abord."],
+    ["Mes jeux seront-ils supprimés ?", "Oui, la réinitialisation retire les logiciels et les jeux. Tu les retélécharges ensuite avec tes comptes, et la page Applications de ZYLN réinstalle les lanceurs en un clic."],
+    ["C'est quoi le code PC ?", "Un code propre à ton ordinateur, affiché au premier lancement. Tu l'envoies à ZYLO sur Discord et tu reçois une clé qui marche sur ce PC."],
+    ["Je dois redemander une clé après une réinitialisation ?", "Normalement non : le code est lié à ta carte mère, donc ta clé doit rester valable. Si tu changes de carte mère ou de PC, il t'en faudra une nouvelle."],
+    ["Pourquoi Windows affiche un avertissement ?", "Parce que ZYLN n'est pas signé avec un certificat payant. Windows prévient pour tout logiciel qu'il ne connaît pas. Prends l'installateur uniquement sur notre Discord."],
+    ["Est-ce que je risque un bannissement ?", "ZYLN n'injecte rien dans les jeux et ne touche ni à leur mémoire ni aux anti-triches. Pour Fortnite, il change le fichier d'options vidéo et une priorité de Windows. À notre connaissance, Epic n'a pas publié d'avis sur cette priorité : elle est facultative."],
+    ["Ça marche sur Windows 10 ?", "Non. L'installateur demande Windows 11 en 64 bits."],
+    ["Et avec une carte AMD ou Intel ?", "L'analyse, les réglages Windows et le mode Live ne dépendent pas de la marque. Les couleurs compétition demandent une carte NVIDIA, et l'alerte de température peut manquer sur les cartes AMD et Intel."],
+    ["ZYLN doit rester ouvert ?", "Pour les clips, les couleurs et la surveillance, oui. Il se range près de l'horloge et peut démarrer avec Windows. Les autres réglages restent en place même s'il est fermé."],
+    ["Comment tout annuler ?", "Page Rapport, puis « Tout restaurer ». Fais-le avant de désinstaller ZYLN. Seul le nettoyage des fichiers temporaires ne s'annule pas."],
+    ["Ça fonctionne avec d'autres jeux que Fortnite ?", "Oui pour l'analyse, les clips, les FPS des jeux DirectX et le mode Live. Les réglages propres au jeu n'existent que pour Fortnite."]
   ];
-  const col = g => g.map(([h, qs]) => `<p class="faqh">${h}</p>` + qs.map(([q, a]) => `<details><summary>${q}</summary><div>${a}</div></details>`).join("")).join("");
-  $("#faqList").innerHTML = `<div>${col(faq.slice(0, 2))}</div><div>${col(faq.slice(2))}</div>`;
+  for (const [q, r] of faq) {
+    const d = document.createElement("details"), s = document.createElement("summary"), p = document.createElement("p");
+    s.textContent = q; p.textContent = r; d.append(s, p); $("#faqs").append(d);
+  }
 
-  // Réglages
-  $("#prixVal").textContent = CONFIG.prix;
-  const buy = CONFIG.achat || CONFIG.discord || (CONFIG.email ? "mailto:" + CONFIG.email : "");
-  if (buy) document.querySelectorAll(".buy").forEach(a => a.href = buy);
-  const bits = [];
-  if (CONFIG.discord) bits.push(`<a href="${esc(CONFIG.discord)}">notre Discord</a>`);
-  if (CONFIG.email) bits.push(`<a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>`);
-  $("#contactText").innerHTML = bits.length ? bits.join(" ou ") : "les liens arrivent bientôt.";
-  $("#year").textContent = new Date().getFullYear();
+  document.querySelectorAll("[data-discord]").forEach(a => a.href = CONFIG.discord);
+  $("#adresse").textContent = CONFIG.discord.replace(/^https?:\/\//, "");
+  $("#version").textContent = CONFIG.version;
+  $("#jeune").hidden = !CONFIG.pasEncoreTeste;
+  if (CONFIG.telechargement) { $("#dl").href = CONFIG.telechargement; $("#dl").textContent = "Télécharger pour Windows 11"; }
+  if (CONFIG.video) {
+    const v = Object.assign(document.createElement("video"), { controls: true, playsInline: true, preload: "metadata", poster: CONFIG.affiche, src: CONFIG.video });
+    v.setAttribute("aria-label", "Vidéo de présentation de ZYLN");
+    if (CONFIG.sousTitres) v.append(Object.assign(document.createElement("track"), { kind: "captions", srclang: "fr", label: "Français", src: CONFIG.sousTitres, default: true }));
+    $("#screen").replaceChildren(v);
+  }
 
-  // Toucher une capture l'ouvre en grand
-  document.querySelectorAll(".shot img").forEach(i => { const a = document.createElement("a"); a.href = i.getAttribute("src"); a.target = "_blank"; a.rel = "noopener"; i.replaceWith(a); a.append(i); });
-
-  // Dernière version publiée sur GitHub : lien direct vers le .exe
-  fetch("https://api.github.com/repos/Zylnfn/zyln/releases/latest")
-    .then(r => r.ok ? r.json() : null)
-    .then(rel => {
-      const exe = rel && (rel.assets || []).find(a => /\.exe$/i.test(a.name));
-      if (!exe) return;
-      document.querySelectorAll(".dl-link").forEach(a => a.href = exe.browser_download_url);
-      const v = String(rel.tag_name || "").replace(/^v/, "");
-      if (v) document.querySelectorAll(".ver").forEach(e => e.textContent = v);
-    })
-    .catch(() => {});
+  // Toucher une capture l'agrandit
+  const zoom = $("#zoom"), grand = zoom.querySelector("img");
+  document.querySelectorAll(".shot img").forEach(i => {
+    const b = document.createElement("button");
+    b.type = "button"; b.setAttribute("aria-label", "Agrandir : " + i.alt);
+    i.replaceWith(b); b.append(i);
+    b.addEventListener("click", () => { grand.src = i.src; grand.alt = i.alt; zoom.showModal(); });
+  });
+  $("#fermer").addEventListener("click", () => zoom.close());
+  zoom.addEventListener("click", e => { if (e.target === zoom) zoom.close(); });
 }
 </script>
 </body>
