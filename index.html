@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZYLN by ZYLO</title>
-<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
+<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, un guide vidéo, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
 <meta name="description" content="ZYLN analyse ton PC Windows 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. Gratuit.">
 <meta property="og:title" content="ZYLN by ZYLO">
 <meta property="og:description" content="Ton PC réglé pour le jeu et le live. Gratuit, pour Windows 11.">
@@ -82,6 +82,7 @@ figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 .screen>*{width:100%;height:100%;object-fit:cover}
 .screen p{position:absolute;inset:auto 0 0;height:auto;max-width:none;margin:0;padding:18px 24px;background:#07030fe6;font-weight:600;font-size:clamp(16px,2vw,22px)}
 
+.texte{margin-top:14px;border-color:#a56bff}.texte summary::after{color:#fff}
 .feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:clamp(56px,7vw,100px)}
 .feat:nth-of-type(even) .shot{order:-1}
 .feat:nth-of-type(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
@@ -205,9 +206,10 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 </div></section>
 
 <section class="band film" id="video"><div class="wrap">
-  <h2>ZYLN expliqué en vidéo</h2>
-  <p class="lead">Le tour complet du logiciel, avec une voix qui te guide de l'installation jusqu'à ton premier clip.</p>
+  <h2>Installe ZYLN avec la vidéo</h2>
+  <p class="lead">En moins de deux minutes, une voix te guide de la sauvegarde de tes fichiers jusqu'à ta première analyse.</p>
   <div class="screen" id="screen"><img src="img/partage.jpg" width="1280" height="720" alt=""><p>La vidéo arrive bientôt.</p></div>
+  <details class="texte"><summary>Lire le texte de la vidéo</summary><p>Salut ! Aujourd'hui, je te montre comment installer ZYLN, étape par étape. C'est gratuit, et tu vas voir, c'est vraiment simple.</p><p>Première étape : tu sauvegardes tes fichiers. Tes photos, tes clips, tes documents : tout ce que tu veux garder, tu le copies sur une clé USB.</p><p>Ensuite, tu réinitialises ton PC. Dans les Paramètres, tu vas dans Système, puis Récupération, et tu cliques sur Réinitialiser le PC. Attention, ça peut tout effacer, donc jamais sans ta sauvegarde !</p><p>Une fois Windows tout propre, tu lances l'installateur de ZYLN. Windows va peut-être t'avertir, parce que le logiciel n'est pas signé. Si ton fichier vient bien de notre site ou de notre Discord, clique sur Informations complémentaires, puis sur Exécuter quand même.</p><p>ZYLN s'ouvre, et il t'affiche le code de ton PC. Tu le copies, et tu l'envoies sur Discord : en message à ZYLO ou à ZYLN, ou en créant un ticket dans le salon ticket.</p><p>Dès que tu reçois ta clé, tu mets ton pseudo, tu colles la clé, et tu te connectes. Et garde-la bien : elle marche seulement sur ton PC.</p><p>Dernière étape, la meilleure : tu cliques sur Analyser et optimiser. ZYLN regarde ton PC, et te propose des réglages. Tu choisis, tu appliques, et si ça ne te plaît pas, tu reviens en arrière.</p><p>Et voilà, ZYLN est prêt ! Tu as tes jeux, le mode Live pour TikTok, tes clips avec le montage, tes périphériques, tes applications, et les températures de ton PC.</p><p>Par contre, on est honnêtes avec toi : c'est une toute première version, pas encore testée sur un vrai Windows 11, et on ne promet pas de FPS magiques. Donc, dis-nous ce que tu en penses ! Rejoins-nous sur Discord, et bon jeu !</p></details>
 </div></section>
 
 <section class="band" id="fonctions"><div class="wrap">
@@ -413,9 +415,9 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
     discord: "https://discord.gg/sPeQRD8JvY",
     version: "0.6.0",
     telechargement: "",   // lien direct vers l'installateur ; vide = le bouton mène au Discord
-    video: "",            // ex. "video/zyln-presentation.mp4" ; vide = « La vidéo arrive bientôt »
-    affiche: "img/partage.jpg",
-    sousTitres: "",       // ex. "video/zyln-presentation.vtt"
+    video: "video/guide-installation.mp4",   // vide = « La vidéo arrive bientôt »
+    affiche: "video/guide-installation.jpg",
+    sousTitres: "",       // déjà incrustés dans l'image de la vidéo
     pasEncoreTeste: true  // false quand ZYLN a été essayé sur de vrais PC
   };
   // ========================
