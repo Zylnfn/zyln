@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZYLN by ZYLO</title>
-<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 10 et 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, une vidéo verticale, le guide d'installation, la réinitialisation facultative, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
-<meta name="description" content="ZYLN analyse ton PC Windows 10 ou 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. Gratuit.">
+<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel à 15 € pour Windows 10 et 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, une vidéo verticale, le guide d'installation, la réinitialisation facultative, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
+<meta name="description" content="ZYLN analyse ton PC Windows 10 ou 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. 15 €.">
 <meta property="og:title" content="ZYLN by ZYLO">
-<meta property="og:description" content="Ton PC réglé pour le jeu et le live. Gratuit, pour Windows 10 et 11.">
+<meta property="og:description" content="Ton PC réglé pour le jeu et le live. 15 €, pour Windows 10 et 11.">
 <meta property="og:image" content="https://zylnfn.github.io/zyln/img/partage.jpg">
 <link rel="icon" href="img/icone.png" type="image/png">
 <style>
@@ -49,6 +49,8 @@ nav>a:first-child img{height:62px;width:auto}
 .links{display:flex;gap:22px}
 .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}
 .links a:hover{color:var(--pink)}
+.btn.pay{background:var(--violet)}
+.free .btn{margin-top:22px}
 nav .btn{min-height:46px;padding:6px 18px;font-size:16px}
 nav .btn svg{width:22px;height:22px}
 @media(max-width:960px){.links{display:none}}
@@ -178,7 +180,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 
 <header><div class="wrap"><nav aria-label="Menu principal">
   <a href="#top"><img src="img/logo.webp" width="760" height="706" alt="ZYLN by ZYLO Optimisation, retour en haut"></a>
-  <div class="links"><a href="#a-quoi-ca-sert">À quoi ça sert</a><a href="#video">Vidéo</a><a href="#fonctions">Fonctions</a><a href="#securite">Sécurité</a><a href="#guide">Installation</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#a-quoi-ca-sert">À quoi ça sert</a><a href="#video">Vidéo</a><a href="#fonctions">Fonctions</a><a href="#securite">Sécurité</a><a href="#guide">Installation</a><a href="#prix">Prix</a><a href="#faq">FAQ</a></div>
   <a class="btn dis" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Discord</a>
 </nav></div></header>
 
@@ -189,10 +191,11 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
     <h1>Ton PC réglé pour le jeu et le live</h1>
     <p class="lead">ZYLN analyse ton PC, te propose les réglages utiles pour jouer et streamer, les applique quand tu dis oui, et sait les annuler.</p>
     <div class="cta">
+      <a class="btn pay" data-paiement href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener">Payer l'opti <span data-prix>15 €</span></a>
       <a class="btn dis" data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#discord"/></svg>Rejoindre le Discord</a>
       <a class="btn line" href="#guide">Voir comment l'installer</a>
     </div>
-    <ul><li>Gratuit</li><li>Windows 10 et 11</li><li>Réglages réversibles</li></ul>
+    <ul><li><span data-prix>15 €</span></li><li>Windows 10 et 11</li><li>Réglages réversibles</li></ul>
   </div>
 </section>
 
@@ -354,7 +357,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   <h2>L'installation, étape par étape</h2>
   <p class="lead">ZYLN s'installe sur ton Windows actuel, sans rien réinstaller. Tes fichiers et tes jeux restent en place.</p>
   <ol class="guide">
-    <li><b>Récupère ZYLN</b><span>Rejoins le Discord pour avoir l'installateur.</span></li>
+    <li><b>Récupère ZYLN</b><span>Rejoins le Discord et crée un ticket pour payer l'opti et avoir l'installateur.</span></li>
     <li><b>Lance l'installateur</b><span>Windows peut afficher un avertissement, car le logiciel n'est pas signé. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</span></li>
     <li><b>Envoie ton code PC</b><span>Au premier lancement, clique sur « Copier » à côté du code. Envoie-le à ZYLO ou à ZYLN sur Discord, ou crée un ticket dans le salon #🎫・ᴛɪᴄᴋᴇᴛ.</span></li>
     <li><b>Entre ta clé</b><span>Mets ton pseudo, colle la clé reçue, qui commence par ZYLNBYZYLO, puis « Se connecter ».</span></li>
@@ -378,7 +381,8 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 </div></section>
 
 <section class="band deep" id="prix"><div class="wrap free">
-  <div><strong>Gratuit</strong><p class="lead">Pas d'achat et pas d'abonnement. La clé sert à ouvrir ZYLN sur ton PC, elle ne se paie pas.</p></div>
+  <div><strong data-prix>15 €</strong><p class="lead">C'est le prix de l'opti ZYLN. Le bouton t'emmène sur notre Discord : crée un ticket dans le salon #🎫・ᴛɪᴄᴋᴇᴛ, on y règle le paiement avec toi, puis tu reçois ta clé.</p>
+    <a class="btn pay" data-paiement href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener">Payer l'opti</a></div>
   <div class="vs">
     <b>Avec un tuto au hasard</b><b>Avec ZYLN</b>
     <span>Les mêmes réglages pour tout le monde</span><span>Une analyse de ton PC d'abord</span>
@@ -411,7 +415,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 </main>
 
 <footer><div class="wrap">
-  <a href="#fonctions">Fonctions</a><a href="#guide">Installation</a><a href="#faq">FAQ</a><a data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener">Discord</a>
+  <a href="#fonctions">Fonctions</a><a href="#guide">Installation</a><a href="#prix">Prix</a><a href="#faq">FAQ</a><a data-discord href="https://discord.gg/sPeQRD8JvY" target="_blank" rel="noopener">Discord</a>
   <p>© 2026 ZYLN by ZYLO Optimisation. Aucun gain de FPS n'est garanti : le résultat dépend de ton matériel et de ton jeu. Fortnite est une marque d'Epic Games. Les autres noms, logos et images de jeux appartiennent à leurs propriétaires. ZYLN n'est affilié ni à eux, ni à TikTok, ni à Discord.</p>
 </div></footer>
 
@@ -422,6 +426,8 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   // ====== À MODIFIER ======
   const CONFIG = {
     discord: "https://discord.gg/sPeQRD8JvY",
+    prix: "15 €",
+    paiement: "",         // invitation Discord créée depuis le salon ticket ; vide = le lien Discord ci-dessus
     version: "0.8.1",
     telechargement: "",   // lien direct vers l'installateur ; vide = le bouton mène au Discord
     video: "video/zyln-de-a-a-z.mp4",   // vide = « La vidéo arrive bientôt »
@@ -436,6 +442,7 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
     ["Combien de FPS je vais gagner ?", "Personne ne peut te le dire d'avance. Un PC mal réglé peut y gagner, un PC déjà bien réglé bougera peu ou pas du tout. ZYLN ne promet aucun chiffre : il mesure chez toi, avant et après."],
     ["Dois-je réinitialiser mon PC avant ?", "Non, c'est facultatif. Cela peut aider si ton PC est encombré ou s'il a déjà reçu d'autres optimiseurs. Une réinitialisation peut effacer tes fichiers : fais une sauvegarde avant."],
     ["ZYLN supprime-t-il mes jeux ?", "Non. Seule une réinitialisation de Windows, si tu la choisis, retire les logiciels et les jeux. Tu les retélécharges ensuite avec tes comptes, et la page Applications de ZYLN réinstalle les lanceurs en un clic."],
+    ["Combien ça coûte et comment payer ?", "L'opti ZYLN est à " + CONFIG.prix + ". Clique sur « Payer l'opti », crée un ticket dans le salon #🎫・ᴛɪᴄᴋᴇᴛ de notre Discord, et on règle le paiement avec toi. Tu reçois ensuite ta clé."],
     ["C'est quoi le code PC ?", "Un code propre à ton ordinateur, affiché au premier lancement. Tu l'envoies à ZYLO ou à ZYLN sur Discord, ou dans un ticket du salon #🎫・ᴛɪᴄᴋᴇᴛ, et tu reçois une clé qui marche sur ce PC."],
     ["Je dois redemander une clé après une réinitialisation ?", "Normalement non : le code est lié à ta carte mère, donc ta clé doit rester valable. Si tu changes de carte mère ou de PC, il t'en faudra une nouvelle."],
     ["Pourquoi Windows affiche un avertissement ?", "Parce que ZYLN n'est pas signé avec un certificat payant. Windows prévient pour tout logiciel qu'il ne connaît pas. Prends l'installateur uniquement sur notre Discord."],
@@ -453,6 +460,8 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
   }
 
   document.querySelectorAll("[data-discord]").forEach(a => a.href = CONFIG.discord);
+  document.querySelectorAll("[data-paiement]").forEach(a => a.href = CONFIG.paiement || CONFIG.discord);
+  document.querySelectorAll("[data-prix]").forEach(e => e.textContent = CONFIG.prix);
   $("#adresse").textContent = CONFIG.discord.replace(/^https?:\/\//, "");
   $("#version").textContent = CONFIG.version;
   $("#jeune").hidden = !CONFIG.pasEncoreTeste;
