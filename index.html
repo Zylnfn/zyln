@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZYLN by ZYLO</title>
-<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 10 et 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, un guide vidéo, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
+<meta name="claude:search" content="Site de ZYLN by ZYLO Optimisation, un logiciel gratuit pour Windows 10 et 11 qui analyse le PC, propose des réglages réversibles pour jouer et streamer, et enregistre des clips. On y lit chaque fonction avec des écrans, une vidéo verticale, la sauvegarde à faire avant l'installation, le guide, une FAQ, et on rejoint le Discord. Page noire et violet néon, titres au pinceau, comme une page produit de logiciel gaming.">
 <meta name="description" content="ZYLN analyse ton PC Windows 10 ou 11, te propose les réglages utiles pour jouer et streamer, et sait les annuler. Gratuit.">
 <meta property="og:title" content="ZYLN by ZYLO">
 <meta property="og:description" content="Ton PC réglé pour le jeu et le live. Gratuit, pour Windows 10 et 11.">
@@ -78,7 +78,11 @@ figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
 .film{background:var(--violet)}
 .film h2,.film p{color:#fff}
 .film .lead{color:#f0e4ff}
-.screen{position:relative;border-radius:16px;overflow:hidden;background:#07030f;aspect-ratio:16/9;margin-top:30px}
+.film .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(28px,6vw,96px);align-items:center}
+.film a{color:#fff}
+.credit{font-size:15px;margin:18px 0 0}
+.screen{position:relative;border-radius:26px;overflow:hidden;background:#07030f;aspect-ratio:9/16;border:6px solid #07030f;width:min(100%,400px);justify-self:center}
+@media(max-width:860px){.film .wrap{grid-template-columns:minmax(0,1fr)}}
 .screen>*{width:100%;height:100%;object-fit:cover}
 .screen p{position:absolute;inset:auto 0 0;height:auto;max-width:none;margin:0;padding:18px 24px;background:#07030fe6;font-weight:600;font-size:clamp(16px,2vw,22px)}
 
@@ -206,11 +210,13 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
 </div></section>
 
 <section class="band film" id="video"><div class="wrap">
-  <h2>Installe ZYLN avec la vidéo</h2>
-  <p class="lead">En moins de deux minutes, une voix te guide de la sauvegarde de tes fichiers jusqu'à ta première analyse.</p>
-  <div class="screen" id="screen"><img src="img/partage.jpg" width="1280" height="720" alt=""><p>La vidéo arrive bientôt.</p></div>
-  <p style="margin:14px 0 0">Depuis cette vidéo, ZYLN fonctionne aussi sur Windows 10, à partir de la version 2004.</p>
-  <details class="texte"><summary>Lire le texte de la vidéo</summary><p>Salut ! Aujourd'hui, je te montre comment installer ZYLN, étape par étape. C'est gratuit, et tu vas voir, c'est vraiment simple.</p><p>Première étape : tu sauvegardes tes fichiers. Tes photos, tes clips, tes documents : tout ce que tu veux garder, tu le copies sur une clé USB.</p><p>Ensuite, tu réinitialises ton PC. Dans les Paramètres, tu vas dans Système, puis Récupération, et tu cliques sur Réinitialiser le PC. Attention, ça peut tout effacer, donc jamais sans ta sauvegarde !</p><p>Une fois Windows tout propre, tu lances l'installateur de ZYLN. Windows va peut-être t'avertir, parce que le logiciel n'est pas signé. Si ton fichier vient bien de notre site ou de notre Discord, clique sur Informations complémentaires, puis sur Exécuter quand même.</p><p>ZYLN s'ouvre, et il t'affiche le code de ton PC. Tu le copies, et tu l'envoies sur Discord : en message à ZYLO ou à ZYLN, ou en créant un ticket dans le salon ticket.</p><p>Dès que tu reçois ta clé, tu mets ton pseudo, tu colles la clé, et tu te connectes. Et garde-la bien : elle marche seulement sur ton PC.</p><p>Dernière étape, la meilleure : tu cliques sur Analyser et optimiser. ZYLN regarde ton PC, et te propose des réglages. Tu choisis, tu appliques, et si ça ne te plaît pas, tu reviens en arrière.</p><p>Et voilà, ZYLN est prêt ! Tu as tes jeux, le mode Live pour TikTok, tes clips avec le montage, tes périphériques, tes applications, et les températures de ton PC.</p><p>Par contre, on est honnêtes avec toi : c'est une toute première version, pas encore testée sur un vrai Windows 11, et on ne promet pas de FPS magiques. Donc, dis-nous ce que tu en penses ! Rejoins-nous sur Discord, et bon jeu !</p></details>
+  <div><h2>L'opti ZYLN de A à Z, en vidéo</h2>
+  <p class="lead">En une minute et demie : ta clé, l'analyse, l'optimisation, puis chaque nouveauté page par page.</p>
+  <p>La vidéo a été faite avec la version 0.8.0 et ne cite que Windows 11. Depuis la 0.8.1, ZYLN s'installe aussi sur Windows 10.</p>
+  <p><b>Avant de te lancer, suis <a href="#sauvegarde">la sauvegarde et l'installation</a> expliquées plus bas.</b></p>
+  <details class="texte"><summary>Lire le texte de la vidéo</summary><p>Ton PC a des chutes de FPS ? Je te montre l'opti ZYLN de A à Z.</p><p>Étape 1 : installe ZYLN sur ton Windows 11, sans rien réinstaller. Envoie ton code PC sur Discord, et colle la clé que tu reçois.</p><p>Étape 2 : ouvre la page Optimisation. ZYLN lit chaque réglage. Ce qui est déjà bon, il n'y touche pas.</p><p>Étape 3 : ferme Fortnite et clique sur Optimiser ce PC. Un point de restauration est demandé avant de commencer, et chaque réglage s'annule quand tu veux.</p><p>Moins de processus : les services Windows sont regroupés, et l'arrière-plan est allégé pendant ton jeu.</p><p>Carte NVIDIA : puissance maximale en jeu, et une seule image d'avance, pour moins de délai. Sur AMD, ZYLN te dit quoi régler.</p><p>Processeur : Fortnite passe en priorité haute, et Defender ne relit plus les fichiers ouverts par ton jeu. Ton antivirus reste actif.</p><p>Fortnite et Retrac : ombres et effets au plus bas, et couleurs compétition à 75 % sur NVIDIA.</p><p>Mémoire : dès 50 % de RAM occupée, ZYLN libère celle des logiciels en arrière-plan.</p><p>Manette : ZYLN mesure son rythme d'envoi, et garde tes ports USB éveillés.</p><p>Côté chauffe : tes températures en direct, et les ventilateurs de ta carte NVIDIA à 65 % minimum.</p><p>Tu streames ? Active le mode Live : ton jeu passe en premier, et les notifications sont coupées.</p><p>Dernière étape : redémarre ton PC et lance ta partie.</p><p>Pour avoir ta clé, rejoins le Discord ZYLN !</p></details>
+  <p class="credit">Voix : SIWIS, <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
+  <div class="screen" id="screen"><img src="video/zyln-de-a-a-z.jpg" width="720" height="1280" alt=""><p>La vidéo arrive bientôt.</p></div>
 </div></section>
 
 <section class="band" id="fonctions"><div class="wrap">
@@ -418,8 +424,8 @@ dialog .btn{margin-top:10px;background:var(--violet);cursor:pointer}
     discord: "https://discord.gg/sPeQRD8JvY",
     version: "0.8.1",
     telechargement: "",   // lien direct vers l'installateur ; vide = le bouton mène au Discord
-    video: "video/guide-installation.mp4",   // vide = « La vidéo arrive bientôt »
-    affiche: "video/guide-installation.jpg",
+    video: "video/zyln-de-a-a-z.mp4",   // vide = « La vidéo arrive bientôt »
+    affiche: "video/zyln-de-a-a-z.jpg",
     sousTitres: "",       // déjà incrustés dans l'image de la vidéo
     pasEncoreTeste: true  // false quand ZYLN a été essayé sur de vrais PC Windows 10
   };
