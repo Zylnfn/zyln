@@ -168,6 +168,8 @@ nav .btn{min-height:46px;padding:6px 18px;font-size:16px}
 
 .price{background:var(--violet)}
 .price .wrap{position:relative}
+.ticket>.avis{grid-column:1/-1;padding-block:22px;background:#2a1056;border-top:1px solid #56319a}
+.avis p{margin:0;max-width:92ch;font-size:16px}
 .fan{position:absolute;width:150px;aspect-ratio:5/7}
 .fan svg{width:100%;height:100%}
 .fan:nth-of-type(1){right:70px;top:-74px;rotate:14deg}.fan:nth-of-type(2){right:170px;top:-62px;rotate:-7deg}
@@ -276,9 +278,9 @@ dialog .btn{margin-top:10px}
   <div class="tabs" id="tabs" role="tablist" aria-label="Fonctions de ZYLN"></div>
   <div class="panes" id="panes">
     <article class="pane" data-nom="Optimisation"><div><h3>Un bouton, et tout est passé en revue</h3>
-      <p>Processus, processeur, carte graphique, latence, réseau : ZYLN lit chaque réglage et te montre ce qui est à corriger.</p>
-      <ul class="tick"><li>Moins de processus en arrière-plan</li><li>Un profil NVIDIA réglé pour ton jeu</li><li>Un mode simulation, pour voir sans rien modifier</li></ul></div>
-      <img src="img/optimisation.webp" width="1040" height="775" alt="Page Optimisation de ZYLN : réglages à appliquer, réglages déjà bons et rubriques"></article>
+      <p>FPS en jeu, délai, connexion, nettoyage : ZYLN lit chaque réglage et te montre ce qui est à corriger.</p>
+      <ul class="tick"><li>Moins de processus et de services Windows</li><li>Un profil NVIDIA réglé pour ton jeu</li><li>Un nettoyage du disque chaque semaine, pour gagner de la place</li></ul></div>
+      <img src="img/optimisation-v2.webp" width="1280" height="830" alt="Rubrique FPS en jeu de ZYLN : réglages à corriger, chacun avec son bouton Appliquer"></article>
     <article class="pane" data-nom="Fortnite"><div><h3>Fortnite, réglé à ta façon</h3>
       <p>Affichage, résolution et limite de FPS se changent depuis ZYLN. Un bouton remet tes réglages d'origine.</p>
       <ul class="tick"><li>Des couleurs plus vives en jeu, sur carte NVIDIA</li><li>Des couleurs visibles aussi en partage Discord</li><li>Le jeu en priorité haute, si tu le veux</li></ul>
@@ -319,7 +321,7 @@ dialog .btn{margin-top:10px}
       <li><b>Lance l'installateur</b><span>Si Windows t'avertit, clique sur « Informations complémentaires », puis « Exécuter quand même ».</span></li>
       <li><b>Envoie ton code PC</b><span>ZYLN l'affiche au démarrage. Copie-le et envoie-le à ZYLO ou à ZYLN, ou dans ton ticket.</span></li>
       <li><b>Colle ta clé</b><span>Ajoute ton pseudo, puis clique sur « Se connecter ».</span></li>
-      <li><b>Clique sur « Analyser et optimiser »</b><span>Garde les réglages qui te conviennent, puis redémarre ton PC.</span></li>
+      <li><b>Clique sur « Analyser et optimiser »</b><span>Lis les cases, décoche ce dont tu te sers, puis redémarre ton PC.</span></li>
     </ol></div>
   <div class="film" id="video">
     <div class="screen" id="screen"><img src="video/presentation-et-installation.jpg" width="720" height="1280" alt=""><p>La vidéo arrive bientôt.</p></div>
@@ -329,13 +331,13 @@ dialog .btn{margin-top:10px}
 </div></section>
 
 <section class="band" id="securite"><div class="wrap">
-  <h2>Tu peux toujours revenir en arrière</h2>
-  <p class="lead">ZYLN garde la valeur d'origine de chaque réglage. Tu les annules un par un, ou tous d'un coup.</p>
+  <h2>Tu peux revenir en arrière</h2>
+  <p class="lead">ZYLN garde la valeur d'origine de chaque réglage. Tu les annules un par un, ou tous d'un coup, à quelques exceptions près.</p>
   <div class="two">
     <div><h3>Ce que ZYLN ne touche pas</h3>
-      <ul class="never"><li>La protection de Defender, le pare-feu et Windows Update</li><li>Les anti-triches et la mémoire des jeux</li><li>Tes pilotes déjà installés</li><li>Tes données : ZYLN n'envoie rien de lui-même</li></ul></div>
+      <ul class="never"><li>La protection de Defender et le pare-feu</li><li>Les anti-triches et la mémoire des jeux</li><li>Tes documents, tes photos et tes mots de passe</li><li>Tes données : ZYLN n'envoie rien de lui-même</li></ul></div>
     <div><h3>Ce qu'il faut savoir</h3>
-      <ul class="know"><li><b>Deux nettoyages sont définitifs :</b> les fichiers temporaires et le cache de Discord. ZYLN te demande avant.</li><li><b>Defender reste actif,</b> mais ne relit plus les fichiers ouverts par ton jeu. Cette exception s'annule aussi.</li><li><b>Le fichier d'options de Fortnite</b> est le seul fichier de jeu modifié. Il est sauvegardé avant.</li></ul></div>
+      <ul class="know"><li><b>Windows Update est coupé,</b> sauf si tu décoches la case. Ton PC ne reçoit alors plus les correctifs de sécurité de Windows. Remets-le une fois par mois, le temps de faire les mises à jour.</li><li><b>Une quarantaine de services sont coupés aussi,</b> dont le Microsoft Store. Chaque case dit ce qui cessera de marcher.</li><li><b>Ton pilote NVIDIA peut être remplacé,</b> seulement si ta version est connue pour faire chuter les FPS. ZYLN prend la version officielle chez NVIDIA. L'ancien se remet depuis Windows, avec « Restaurer le pilote ».</li><li><b>Ce qui ne s'annule pas :</b> les nettoyages (fichiers temporaires, restes de mises à jour, caches des navigateurs et des logiciels), et les données des applis Windows que tu désinstalles.</li><li><b>Defender reste actif,</b> mais ne relit plus les fichiers ouverts par ton jeu. Cette exception s'annule aussi.</li><li><b>Le fichier d'options de Fortnite</b> est le seul fichier de jeu modifié. Il est sauvegardé avant.</li></ul></div>
   </div>
 </div></section>
 
@@ -346,6 +348,7 @@ dialog .btn{margin-top:10px}
   <div class="stub"><strong data-prix>15 €</strong>
     <a class="btn" data-paiement href="https://discord.gg/3ddX3Vzfrj" target="_blank" rel="noopener">Payer l'opti</a>
     <p>Le bouton ouvre le salon <span class="nw">#🎫・ᴛɪᴄᴋᴇᴛ</span> de notre Discord. On y règle le paiement avec toi, puis tu reçois ta clé.</p></div>
+  <div class="avis"><p><b>À savoir avant d'installer : ZYLN coupe Windows Update d'office.</b> Ton PC ne reçoit alors plus les correctifs de sécurité de Windows. Pour le garder, décoche sa case avant de valider. Pour le remettre : page Optimisation, « Windows plus léger », « À couper », « Annuler » sur sa ligne, puis redémarre.</p></div>
 </div></div></section>
 
 <section class="band" id="faq"><div class="wrap faq">
@@ -374,7 +377,7 @@ dialog .btn{margin-top:10px}
     discord: "https://discord.gg/sPeQRD8JvY",
     prix: "15 €",
     paiement: "https://discord.gg/3ddX3Vzfrj",   // invitation créée depuis le salon ticket ; vide = le lien Discord ci-dessus
-    version: "0.8.1",
+    version: "0.12.6",
     video: "video/presentation-et-installation.mp4",   // vide = « La vidéo arrive bientôt »
     affiche: "video/presentation-et-installation.jpg",
     pasEncoreTeste: true  // false quand ZYLN a été essayé sur de vrais PC Windows 10
@@ -385,13 +388,15 @@ dialog .btn{margin-top:10px}
   const faq = [
     ["Combien de FPS je vais gagner ?", "Personne ne peut te le dire d'avance. Un PC mal réglé peut y gagner, un PC déjà bien réglé bougera peu ou pas du tout. ZYLN ne promet aucun chiffre : tu mesures chez toi, avant et après."],
     ["Dois-je réinitialiser mon PC avant ?", "Non, c'est facultatif. Cela peut aider si ton PC est encombré ou s'il a déjà reçu d'autres optimiseurs.", "Attention : une réinitialisation retire tes logiciels et tes jeux, et peut effacer tous tes fichiers. Copie avant, sur une clé USB ou un disque externe : tes photos, clips et documents, tes mots de passe, tes réglages de jeux et ta clé de récupération BitLocker si ton disque est chiffré.", "Sur Windows 11 : Paramètres, Système, Récupération. Sur Windows 10 : Paramètres, Mise à jour et sécurité, Récupération. Garde un portable branché au secteur."],
+    ["Qu'est-ce qui ne marchera plus sur mon PC ?", "Par défaut, ZYLN coupe surtout Windows Update, le Microsoft Store, la position, l'éclairage nocturne, l'historique du presse-papiers (Windows + V) et le bureau à distance. Sur un PC fixe, il coupe aussi le scanner.", "Le Bluetooth, l'impression, la connexion Xbox et Microsoft, le VPN de Windows et l'accès aux télés et disques de la maison peuvent être coupés aussi. ZYLN laisse leur case décochée s'il voit que ton PC s'en sert, mais vérifie avant d'appliquer.", "Chaque case dit ce qui cessera de marcher. Décoche ce dont tu te sers. Pour le retrouver plus tard, annule le réglage dans ZYLN, puis redémarre."],
+    ["Mon PC est-il moins protégé sans Windows Update ?", "Oui, si tu le laisses coupé longtemps : les correctifs de sécurité de Windows n'arrivent plus. Defender et le pare-feu restent actifs, et ZYLN demande à Defender de se mettre à jour chaque jour quand il est ouvert. Tu peux garder Windows Update en décochant sa case.", "Si tu le coupes, remets-le une fois par mois : page Optimisation, « Windows plus léger », « À couper », « Annuler » sur sa ligne. Redémarre, fais les mises à jour, puis coupe-le de nouveau. Désinstaller ZYLN le remet aussi."],
     ["Pourquoi Windows affiche un avertissement ?", "Parce que ZYLN n'est pas signé avec un certificat payant. Windows prévient pour tout logiciel qu'il ne connaît pas. Prends l'installateur uniquement sur notre Discord."],
     ["Est-ce que je risque un bannissement ?", "ZYLN n'injecte rien dans les jeux et ne touche ni à leur mémoire ni aux anti-triches. Pour Fortnite, il change son fichier d'options, le profil NVIDIA du jeu et une priorité de Windows. À notre connaissance, Epic n'a pas publié d'avis sur cette priorité : elle est facultative."],
     ["À quoi servent le code PC et la clé ?", "Le code est propre à ton ordinateur. Tu nous l'envoies, et tu reçois une clé qui ouvre ZYLN sur ce PC, même sans Internet.", "Après une réinitialisation, ta clé doit normalement rester valable. Si tu changes de carte mère ou de PC, il t'en faudra une nouvelle."],
     ["Ça marche sur Windows 10 et sur AMD ou Intel ?", "Oui pour Windows 10, à partir de la version 2004 en 64 bits. Deux réglages n'existent que sur Windows 11 : le timer à 0,5 ms et les jeux en fenêtre optimisés.", "L'analyse, les réglages Windows et le mode Live ne dépendent pas de la marque. Les couleurs plus vives demandent une carte NVIDIA, et l'alerte de température peut manquer sur AMD et Intel."],
     ["Ça fonctionne avec d'autres jeux que Fortnite ?", "Oui pour l'analyse, les clips, les FPS des jeux DirectX et le mode Live. Les réglages propres au jeu n'existent que pour Fortnite."],
     ["ZYLN doit rester ouvert ?", "Pour les clips, les couleurs et la surveillance, oui. Il se range près de l'horloge et peut démarrer avec Windows. Les autres réglages restent en place même s'il est fermé."],
-    ["Comment tout annuler ?", "Page Rapport, puis « Tout restaurer ». Fais-le avant de désinstaller ZYLN. Seuls les nettoyages, fichiers temporaires et cache de Discord, ne s'annulent pas."]
+    ["Comment tout annuler ?", "Page Rapport, puis « Tout restaurer ». Fais-le avant de désinstaller ZYLN. Ne s'annulent pas : les nettoyages du disque et les données des applis Windows désinstallées."]
   ];
   for (const [q, ...r] of faq) {
     const d = document.createElement("details"), s = document.createElement("summary");
