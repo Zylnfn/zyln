@@ -295,7 +295,7 @@ dialog .btn{margin-top:10px}
 
 <section class="band" id="demo"><div class="wrap large">
   <h2>Essaie l'optimisation, ici</h2>
-  <p class="lead">Le même écran que dans le logiciel. C'est un exemple : rien ne change sur ton PC.</p>
+  <p class="lead">Le même écran que dans le logiciel. C'est un exemple avec dix réglages : rien ne change sur ton PC.</p>
   <div class="fen app">
     <div class="men" aria-hidden="true"><img src="img/z.webp" width="249" height="400" alt=""><ul><li>Accueil</li><li class="ici">Optimisation</li></ul><b>Matériel</b><ul><li>Mon PC</li><li>Souris</li><li>Manette</li></ul><b>Jeux et applications</b><ul><li>Jeux</li><li>Applications</li><li>Clip et stream</li></ul></div>
     <div class="pan" id="pan"></div>
@@ -309,13 +309,13 @@ dialog .btn{margin-top:10px}
   <div class="panes" id="panes">
     <article class="pane" data-nom="Optimisation"><div><h3>Des conseils choisis pour ton PC</h3>
       <p>ZYLN regarde ton matériel et Windows, puis te dit quels réglages activer, et pourquoi.</p>
-      <ul class="tick"><li>Performance, latence, réseau et confidentialité</li><li>Tu choisis avant que quoi que ce soit change</li><li>Chaque réglage se coupe avec son interrupteur</li></ul></div>
-      <img src="img/v1-optimisation.webp" width="1630" height="965" alt="Page Optimisation après l'analyse : 22 réglages activés sur 25, trois conseillés à activer"></article>
+      <ul class="tick"><li>Huit catégories, 160 options sur le PC d'exemple</li><li>Les réglages conseillés d'un côté, les options au choix de l'autre</li><li>Chaque réglage se coupe avec son interrupteur</li></ul></div>
+      <img src="img/v110-optimisation.webp" width="1630" height="965" alt="Page Optimisation après l'analyse : 101 options activées sur 160, trois conseillées à activer"></article>
     <article class="pane" data-nom="Jeux"><div><h3>Fortnite prêt en un clic</h3>
-      <p>Choisis 144, 165 ou 240 FPS, la même valeur que ton écran. ZYLN écrit le profil compétitif, et sait remettre tes anciens réglages.</p>
+      <p>Choisis 144, 165 ou 240 FPS, au moins la valeur de ton écran. Si ta limite est plus haute, elle reste la tienne. ZYLN écrit le profil compétitif, et sait remettre tes anciens réglages.</p>
       <ul class="tick"><li>Couleurs compétition à 75 %, sur NVIDIA et AMD</li><li>Tes touches et ta sensibilité ne changent jamais</li><li>Après une partie, la cause de chaque chute de FPS</li><li>Une mesure avant et après, pour juger toi-même</li></ul>
       <p class="small">La limite choisie est un objectif, pas une promesse : tes FPS dépendent de ton PC.</p></div>
-      <img src="img/v1-jeux.webp" width="1630" height="965" loading="lazy" alt="Page Jeux : profil compétitif de Fortnite, affichage, graphismes et limite de FPS"></article>
+      <img src="img/v110-jeux.webp" width="1630" height="965" loading="lazy" alt="Page Jeux : profil compétitif de Fortnite, affichage, graphismes et limite de FPS"></article>
     <article class="pane" data-nom="Mon PC"><div><h3>Tout ton PC, lu en direct</h3>
       <p>Processeur, carte graphique, mémoire, disque, connexion : tu sais ce que tu as, et si quelque chose chauffe.</p>
       <ul class="tick"><li>Températures comparées aux limites du fabricant</li><li>Ping mesuré vers ta box, Paris et Francfort</li><li>« Non disponible » si un capteur ne se lit pas</li></ul>
@@ -376,7 +376,7 @@ dialog .btn{margin-top:10px}
     <div><h3>Ce que ZYLN ne touche pas</h3>
       <ul class="never"><li>La protection de Defender et le pare-feu</li><li>Les anti-triches et la mémoire des jeux</li><li>Tes documents, tes photos et tes mots de passe</li><li>Tes données : ZYLN n'en envoie aucune de lui-même</li></ul></div>
     <div><h3>Ce qu'il faut savoir</h3>
-      <ul class="know"><li><b>Windows Update reste actif.</b> ZYLN le fait seulement passer après tes parties.</li><li><b>Rien ne change sans ton accord.</b> Un point de restauration est demandé à Windows avant d'appliquer les réglages conseillés.</li><li><b>Ton pilote NVIDIA peut être remplacé,</b> seulement si ta version est connue pour faire chuter les FPS, et si tu acceptes. ZYLN prend la version officielle chez NVIDIA.</li><li><b>Ce qui ne s'annule pas depuis ZYLN :</b> les fichiers effacés, les applis désinstallées (à reprendre dans le Microsoft Store) et le pilote NVIDIA (à remettre avec le point de restauration Windows).</li><li><b>Defender reste actif,</b> mais ne relit plus les fichiers ouverts par ton jeu si tu gardes ce réglage. Il s'annule aussi.</li><li><b>Le fichier d'options de Fortnite</b> est le seul fichier de jeu modifié, quand tu le demandes. Tes anciens réglages sont gardés.</li></ul></div>
+      <ul class="know"><li><b>Windows Update reste actif,</b> mais il n'installe plus les pilotes. Ceux de ta carte graphique se prennent dans ZYLN ou chez le fabricant.</li><li><b>Enregistre ton travail avant d'éteindre.</b> À l'arrêt du PC, les logiciels se ferment sans demander, sauf si tu décoches ce réglage.</li><li><b>Rien ne change sans ton accord.</b> Un point de restauration est demandé à Windows avant d'appliquer les réglages conseillés.</li><li><b>Ton pilote NVIDIA peut être remplacé,</b> seulement si ta version est connue pour faire chuter les FPS, et si tu acceptes. ZYLN prend la version officielle chez NVIDIA.</li><li><b>Ce qui ne s'annule pas depuis ZYLN :</b> les fichiers effacés, les applis désinstallées (à reprendre dans le Microsoft Store) et le pilote NVIDIA (à remettre avec le point de restauration Windows).</li><li><b>Defender reste actif,</b> mais ne relit plus le dossier de ton jeu et fait ses analyses quand tu ne joues pas. Il s'annule aussi.</li><li><b>Le fichier d'options de Fortnite</b> est le seul fichier de jeu modifié, quand tu le demandes. Tes anciens réglages sont gardés.</li></ul></div>
   </div>
 </div></section>
 
@@ -387,7 +387,6 @@ dialog .btn{margin-top:10px}
   <div class="stub"><strong data-prix>15 €</strong>
     <a class="btn" data-paiement href="https://discord.gg/cragd8c5rt" target="_blank" rel="noopener">Payer l'opti</a>
     <p>Le bouton ouvre le salon <span class="nw">#🚀・ᴛɪᴄᴋᴇᴛ-ᴏᴘᴛɪᴍɪꜱᴀᴛɪᴏɴ</span> de notre Discord. On y règle le paiement avec toi, puis tu reçois ta clé.</p></div>
-  <div class="avis"><p><b>Correction en cours : la version 1.0 peut ajouter du délai en jeu sur certains PC.</b> Une version corrigée arrive. Déjà client ? Garde ta version actuelle. Sinon, demande dans ton ticket laquelle installer.</p></div>
 </div></div></section>
 
 <section class="band" id="faq"><div class="wrap faq">
@@ -416,7 +415,7 @@ dialog .btn{margin-top:10px}
     discord: "https://discord.gg/sPeQRD8JvY",
     prix: "15 €",
     paiement: "https://discord.gg/cragd8c5rt",   // invitation créée depuis le salon ticket ; vide = le lien Discord ci-dessus
-    version: "1.0.1",
+    version: "1.1.0",
     video: "video/nouveau-zyln.mp4",   // vide = « La vidéo arrive bientôt »
     affiche: "video/nouveau-zyln.jpg",
     pasEncoreTeste: true  // false quand cette version a été essayée sur de vrais PC
@@ -427,8 +426,8 @@ dialog .btn{margin-top:10px}
   const faq = [
     ["Combien de FPS je vais gagner ?", "Personne ne peut te le dire d'avance. Un PC mal réglé peut y gagner, un PC déjà bien réglé bougera peu ou pas du tout. ZYLN ne promet aucun chiffre : tu mesures chez toi, avant et après."],
     ["Dois-je réinitialiser mon PC avant ?", "Non, c'est facultatif. Cela peut aider si ton PC est encombré ou s'il a déjà reçu d'autres optimiseurs.", "Attention : une réinitialisation retire tes logiciels et tes jeux, et peut effacer tous tes fichiers. Copie avant, sur une clé USB ou un disque externe : tes photos, clips et documents, tes mots de passe, tes réglages de jeux et ta clé de récupération BitLocker si ton disque est chiffré.", "Sur Windows 11 : Paramètres, Système, Récupération. Sur Windows 10 : Paramètres, Mise à jour et sécurité, Récupération. Garde un portable branché au secteur."],
-    ["Qu'est-ce qui ne marchera plus sur mon PC ?", "Presque rien avec les réglages conseillés : l'enregistrement automatique de la Xbox Game Bar, les pubs et suggestions de Windows, et la recherche Internet du menu Démarrer.", "Le reste est au choix : impression, Bluetooth, widgets, applis de Windows. Chaque interrupteur dit à quoi il sert, et se remet."],
-    ["ZYLN coupe-t-il Windows Update ?", "Non. Tes mises à jour de sécurité continuent, ZYLN les fait seulement passer après tes parties. Defender et le pare-feu restent actifs."],
+    ["Qu'est-ce qui ne marchera plus sur mon PC ?", "Avec les réglages conseillés : les captures et les widgets de Windows, la recherche Internet du menu Démarrer, les historiques de recherche et d'activité, le Bureau à distance, l'assistance à distance, le fax et le portefeuille de Windows.", "Les services Xbox sont coupés si ZYLN ne trouve ni jeu Xbox ni Minecraft. Sur un PC fixe, la connexion par le visage ou l'empreinte aussi.", "Dans les options au choix, regarde bien ce qui est coché d'avance : Windows + V, position, éclairage nocturne, partage de proximité, courrier et calendrier, téléphone, découverte du réseau, et le Bluetooth si aucun appareil n'est associé. L'impression, le scanner et le compte Microsoft sont décochés.", "Tu vois la liste avant de valider, et tout se remet un par un."],
+    ["ZYLN coupe-t-il Windows Update ?", "Non. Tes mises à jour de sécurité continuent. Avec les réglages conseillés, Windows n'installe simplement plus les pilotes tout seul. Defender et le pare-feu restent actifs."],
     ["Comment savoir qu'une nouvelle version est sortie ?", "ZYLN regarde une fois par jour sur ce site s'il y a du nouveau, sans envoyer ton pseudo, ton code PC ni d'autres données. Tu peux couper cette vérification dans la page Mises à jour. Rien ne s'installe sans ton accord."],
     ["J'ai déjà une ancienne version, je fais quoi ?", "Installe la nouvelle par-dessus : ta clé, tes clips et tes sauvegardes restent.", "Les anciennes versions pouvaient couper Windows Update. Ouvre la page Mises à jour et clique sur « Rallumer » si le bouton est là, puis redémarre."],
     ["Pourquoi Windows affiche un avertissement ?", "Parce que ZYLN n'est pas signé avec un certificat payant. Windows prévient pour tout logiciel qu'il ne connaît pas. Prends l'installateur uniquement sur notre Discord."],
@@ -462,16 +461,16 @@ dialog .btn{margin-top:10px}
   const CONTROLES = [["Processeur", "Température et mode d'alimentation"], ["Carte graphique", "Modèle, température et compatibilité"], ["Mémoire", "Quantité et profil XMP / EXPO"], ["Disque C:", "Espace libre"], ["Connexion", "Câble ou Wi-Fi, carte réseau"], ["Windows", "Version et réglages actuels"]];
   // nom, catégorie, explication, déjà bon ?
   const REGLAGES = [
-    ["Planification GPU matérielle", "Performance", "Carte compatible. Redémarrage requis.", 0],
-    ["Optimiser les jeux fenêtrés", "Latence", "Windows 11 détecté : moins de délai.", 0],
-    ["Carte réseau toujours active", "Réseau", "Tu es en câble : évite les mises en veille.", 0],
+    ["Optimiser les jeux fenêtrés", "Latence", "Windows 11 détecté : moins de délai.", 0],
+    ["Carte réseau toujours active", "Réseau", "Tu es en câble : évite les mises en veille.", 0],
+    ["Visée sans accélération", "Latence", "Visée plus régulière dans les jeux de tir.", 0],
     ["Mode Jeu Windows", "Performance", "Conseillé pour tous les PC de jeu.", 1],
-    ["Alimentation performante", "Performance", "PC fixe détecté : conseillé.", 1],
+    ["Alimentation performante", "Performance", "PC fixe détecté : conseillé.", 1],
     ["Couper l'enregistrement auto", "Performance", "Utile si tu ne clippes pas avec la Game Bar.", 1],
-    ["Visée sans accélération", "Latence", "Visée plus régulière dans les jeux de tir.", 1],
     ["Couper le partage des mises à jour", "Réseau", "Ta connexion reste libre pour jouer.", 1],
     ["Bloquer l'identifiant publicitaire", "Confidentialité", "Vie privée. Aucun effet sur les FPS.", 1],
-    ["Diagnostics facultatifs coupés", "Confidentialité", "Vie privée. Aucun effet sur les FPS.", 1]
+    ["Diagnostics facultatifs coupés", "Confidentialité", "Vie privée. Aucun effet sur les FPS.", 1],
+    ["Publicités personnalisées coupées", "Confidentialité", "Vie privée. Aucun effet sur les FPS.", 1]
   ];
   const CATS = [...new Set(REGLAGES.map(x => x[1]))];
   const el = (t, o = {}, ...k) => { const e = Object.assign(document.createElement(t), o); e.append(...k); return e; };
