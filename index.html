@@ -313,7 +313,7 @@ dialog .btn{margin-top:10px}
       <img src="img/v1-optimisation.webp" width="1630" height="965" alt="Page Optimisation après l'analyse : 22 réglages activés sur 25, trois conseillés à activer"></article>
     <article class="pane" data-nom="Jeux"><div><h3>Fortnite prêt en un clic</h3>
       <p>Choisis 144, 165 ou 240 FPS, la même valeur que ton écran. ZYLN écrit le profil compétitif, et sait remettre tes anciens réglages.</p>
-      <ul class="tick"><li>Tes touches et ta sensibilité ne changent jamais</li><li>Après une partie, la cause de chaque chute de FPS</li><li>Une mesure avant et après, pour juger toi-même</li></ul>
+      <ul class="tick"><li>Couleurs compétition à 75 %, sur NVIDIA et AMD</li><li>Tes touches et ta sensibilité ne changent jamais</li><li>Après une partie, la cause de chaque chute de FPS</li><li>Une mesure avant et après, pour juger toi-même</li></ul>
       <p class="small">La limite choisie est un objectif, pas une promesse : tes FPS dépendent de ton PC.</p></div>
       <img src="img/v1-jeux.webp" width="1630" height="965" loading="lazy" alt="Page Jeux : profil compétitif de Fortnite, affichage, graphismes et limite de FPS"></article>
     <article class="pane" data-nom="Mon PC"><div><h3>Tout ton PC, lu en direct</h3>
@@ -415,7 +415,7 @@ dialog .btn{margin-top:10px}
     discord: "https://discord.gg/sPeQRD8JvY",
     prix: "15 €",
     paiement: "https://discord.gg/cragd8c5rt",   // invitation créée depuis le salon ticket ; vide = le lien Discord ci-dessus
-    version: "1.0.0",
+    version: "1.0.1",
     video: "video/nouveau-zyln.mp4",   // vide = « La vidéo arrive bientôt »
     affiche: "video/nouveau-zyln.jpg",
     pasEncoreTeste: true  // false quand cette version a été essayée sur de vrais PC
@@ -431,9 +431,9 @@ dialog .btn{margin-top:10px}
     ["Comment savoir qu'une nouvelle version est sortie ?", "ZYLN regarde une fois par jour sur ce site s'il y a du nouveau, sans envoyer ton pseudo, ton code PC ni d'autres données. Tu peux couper cette vérification dans la page Mises à jour. Rien ne s'installe sans ton accord."],
     ["J'ai déjà une ancienne version, je fais quoi ?", "Installe la nouvelle par-dessus : ta clé, tes clips et tes sauvegardes restent.", "Les anciennes versions pouvaient couper Windows Update. Ouvre la page Mises à jour et clique sur « Rallumer » si le bouton est là, puis redémarre."],
     ["Pourquoi Windows affiche un avertissement ?", "Parce que ZYLN n'est pas signé avec un certificat payant. Windows prévient pour tout logiciel qu'il ne connaît pas. Prends l'installateur uniquement sur notre Discord."],
-    ["Est-ce que je risque un bannissement ?", "ZYLN n'injecte rien dans les jeux et ne touche ni à leur mémoire ni aux anti-triches. Pour Fortnite, il change son fichier d'options, le profil NVIDIA du jeu et une priorité de Windows. À notre connaissance, Epic n'a pas publié d'avis sur cette priorité : elle est facultative."],
+    ["Est-ce que je risque un bannissement ?", "ZYLN n'injecte rien dans les jeux et ne touche ni à leur mémoire ni aux anti-triches. Pour Fortnite, il change son fichier d'options, les réglages de ta carte NVIDIA ou AMD et une priorité de Windows. À notre connaissance, Epic n'a pas publié d'avis sur cette priorité : elle est facultative."],
     ["À quoi servent le code PC et la clé ?", "Le code est propre à ton ordinateur. Tu nous l'envoies, et tu reçois une clé qui ouvre ZYLN sur ce PC, même sans Internet.", "Après une réinitialisation, ta clé doit normalement rester valable. Si tu changes de carte mère ou de PC, il t'en faudra une nouvelle."],
-    ["Ça marche sur Windows 10 et sur AMD ou Intel ?", "Oui pour Windows 10, à partir de la version 2004 en 64 bits. Deux réglages n'existent que sur Windows 11 : le timer à 0,5 ms et les jeux en fenêtre optimisés.", "L'analyse, les réglages Windows et le mode Live ne dépendent pas de la marque. Les couleurs plus vives demandent une carte NVIDIA, et l'alerte de température peut manquer sur AMD et Intel."],
+    ["Ça marche sur Windows 10 et sur AMD ou Intel ?", "Oui pour Windows 10, à partir de la version 2004 en 64 bits. Deux réglages n'existent que sur Windows 11 : le timer à 0,5 ms et les jeux en fenêtre optimisés.", "L'analyse, les réglages Windows et le mode Live ne dépendent pas de la marque. Les couleurs plus vives demandent une carte NVIDIA ou AMD. L'alerte de température peut manquer sur AMD et Intel.", "Sur une carte AMD Radeon, ZYLN règle aussi AMD Software : Chill, Enhanced Sync, synchronisation verticale, images inventées et limite de FPS oubliée. Radeon Anti-Lag reste à ton choix, et chaque réglage s'annule. Cette partie a été vérifiée avec un pilote simulé, pas encore sur une vraie carte AMD."],
     ["Ça fonctionne avec d'autres jeux que Fortnite ?", "Oui pour l'analyse, les clips, les FPS des jeux DirectX et le mode Live. ZYLN n'écrit les réglages du jeu que pour Fortnite : pour les autres, il te dit quoi choisir dans leur menu."],
     ["ZYLN doit rester ouvert ?", "Pour les clips, les couleurs et la surveillance, oui. Il se range près de l'horloge et peut démarrer avec Windows. Les autres réglages restent en place même s'il est fermé."],
     ["Comment tout annuler ?", "Page Optimisation, puis « Tout désactiver » : chaque réglage activé par ZYLN retrouve sa valeur d'avant. L'historique complet est dans Paramètres, Sauvegardes. Fais-le avant de désinstaller ZYLN.", "Ne s'annulent pas depuis ZYLN : les fichiers effacés, les applis désinstallées et le pilote NVIDIA."]
